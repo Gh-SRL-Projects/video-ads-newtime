@@ -27,7 +27,8 @@ Account e connettori: vedi `PREFERENZE.md`. I prezzi sono quelli visti a ottobre
 ## ElevenLabs
 - **Voci: sempre `eleven_v4`, il modello espressivo, per tutte le voci** (personaggi, narratori, presentatori, battute). Regola globale dell'utente, 03/12/2026.
   - Le voci devono essere **espressive**, recitate come in una pubblicità vera: mai piatte o fredde. Si usano i tag di intonazione tra parentesi quadre (`[excited]`, `[warm]`, `[ironic]`, `[surprised]`…) e la punteggiatura per dare ritmo; nella prova si sceglie la presa più viva.
-  - Niente modelli più vecchi o voci «preset» di altri servizi (per esempio `text2speech_v2` di Higgsfield) se non danno `eleven_v4`. Se ElevenLabs non ha crediti, si chiede all'utente prima di ripiegare su altro.
+  - **Su Higgsfield c'è:** modello `elevenlabs_v4` (verificato il 03/12/2026), parametro `dialogue` = elenco di battute `{text, voice_type: preset|element, voice_id}`, fino a 10 voci nella stessa richiesta, opzionali `stability` e `similarity_boost`. Circa 0,5 crediti per una battuta breve. Accetta le voci preset di Higgsfield (es. «Andre» e «Gia»). Esiste anche `elevenlabs_v4_turbo` (una voce sola): si usa il modello pieno.
+  - **Non usare `text2speech_v2`** (motore generico di Higgsfield: non dice quale versione di ElevenLabs usa). Se né ElevenLabs né Higgsfield danno `eleven_v4`, si chiede all'utente prima di ripiegare su altro.
   - Una voce fissa per ogni personaggio, scelta dalla libreria con il suo `voice_id`. Catalogo in `istruzioni/tipi-video/con-avatar/personaggi.md`.
 - **Mai accelerare la voce o tagliare le pause** dopo la generazione: se è lunga si accorcia il testo.
 - **Voice Changer** (`eleven_multilingual_sts_v2`): cambia la voce di una clip tenendo il labiale.
