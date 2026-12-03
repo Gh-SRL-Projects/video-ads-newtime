@@ -1,0 +1,1051 @@
+{
+ "uscita": "video/2026-10-coppo-sergio-c2",
+ "grade": "eq=contrast=1.12:saturation=0.82:brightness=-0.02:gamma_b=1.04,noise=c0s=7:c0f=t+u",
+ "tagli": [
+  {
+   "src": "../../materiali/sergio/clip/1021_d9036541.mp4",
+   "in": 0.1,
+   "telefono": 5,
+   "zoom": 0.08,
+   "grade": "hue=s=0,eq=contrast=1.18:brightness=-0.03,noise=c0s=9:c0f=t+u",
+   "dur": 2.75
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Italy_s_Golden_Energy_Dawn.mp4",
+   "in": 4.2,
+   "zoom": 0.05,
+   "telefono": 3,
+   "transizione": {
+    "tipo": "fadeblack",
+    "dur": 0.3
+   },
+   "dur": 3.3
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260706151610_0198_D_A001.MP4",
+   "in": 6,
+   "zoom": 0.05,
+   "dur": 3.05
+  },
+  {
+   "src": "../../materiali/sergio/clip/1020_b9eb7dab.mp4",
+   "in": 0,
+   "telefono": 4,
+   "transizione": {
+    "tipo": "fadeblack",
+    "dur": 0.3
+   },
+   "dur": 3.1
+  },
+  {
+   "src": "../../materiali/sergio/clip/1020_5ebd7887.mp4",
+   "in": 2,
+   "telefono": 4,
+   "dur": 3.51
+  },
+  {
+   "src": "../../materiali/sergio/clip/1021_38f98c2c.mp4",
+   "in": 0.0,
+   "telefono": 5,
+   "transizione": {
+    "tipo": "fade",
+    "dur": 0.6
+   },
+   "dur": 4.24
+  },
+  {
+   "src": "../../materiali/sergio/clip/1022_fce1c531.mp4",
+   "in": 0,
+   "zoom": 0.04,
+   "telefono": 4,
+   "dur": 3.3
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260716145440_0049_D_A001.MP4",
+   "in": 3,
+   "zoom": 0.04,
+   "dur": 3.35
+  },
+  {
+   "src": "../../materiali/sergio/clip/1021_16b8bb21.mp4",
+   "in": 0.17,
+   "telefono": 5,
+   "dur": 4.3
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Test Resistenza/Coppo resistenza grandine/iphone mari stretta/IMG_0374.MOV",
+   "in": 9.31,
+   "scossa": 0.62,
+   "dur": 3.4
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Golden_Sun,_Amber_Glow.mp4",
+   "in": 0,
+   "speed": 2.0,
+   "telefono": 3,
+   "dur": 1.7
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Italy_s_Golden_Energy_Dawn.mp4",
+   "in": 6.3,
+   "speed": 0.55,
+   "transizione": {
+    "tipo": "fadeblack",
+    "dur": 0.3
+   },
+   "dur": 1.95
+  },
+  {
+   "src": "../../materiali/sergio/clip/1021_e1acdfb7.mp4",
+   "in": 0.25,
+   "telefono": 5,
+   "dur": 2.35
+  },
+  {
+   "src": "../../materiali/sergio/clip/1020_5ebd7887.mp4",
+   "in": 4.0,
+   "telefono": 4,
+   "zoom": 0.04,
+   "dur": 2.6
+  },
+  {
+   "src": "../../materiali/sergio/clip/1022_84441695.mp4",
+   "in": 0.0,
+   "telefono": 4,
+   "dur": 1.7
+  }
+ ],
+ "stili": {},
+ "testi": [],
+ "cartello": {
+  "fondo": [
+   244,
+   239,
+   230,
+   255
+  ],
+  "accento": [
+   234,
+   91,
+   40,
+   255
+  ],
+  "logo": "../../brand/enersun/logo/logo-colori.png",
+  "larghezza_logo": 0.6,
+  "y_logo": 0.33,
+  "font": "../../kit/font/Poppins-SemiBold.ttf",
+  "font_bold": "../../kit/font/Poppins-Bold.ttf",
+  "size_punti": 44,
+  "bottone": "Scopri di più",
+  "sotto": "Scopri se è adatto al tuo tetto",
+  "testo": [
+   22,
+   32,
+   56
+  ],
+  "punti": [
+   "Niente pannelli a vista",
+   "Aspetto dei coppi tradizionali",
+   "Consulenza gratuita"
+  ],
+  "transizione": {
+   "tipo": "fadeblack",
+   "dur": 0.35
+  },
+  "dur": 4.1
+ },
+ "livello": {
+  "parole": [
+   [
+    "Vorresti",
+    0.14,
+    0.48
+   ],
+   [
+    "il",
+    0.48,
+    0.6
+   ],
+   [
+    "fotovoltaico",
+    0.6,
+    1.32
+   ],
+   [
+    "ma",
+    1.32,
+    1.43
+   ],
+   [
+    "abiti",
+    1.43,
+    1.74
+   ],
+   [
+    "in",
+    1.74,
+    1.86
+   ],
+   [
+    "centro",
+    1.86,
+    2.23
+   ],
+   [
+    "storico?",
+    2.23,
+    2.92
+   ],
+   [
+    "Allora",
+    2.92,
+    3.48
+   ],
+   [
+    "sai",
+    3.48,
+    3.73
+   ],
+   [
+    "bene",
+    3.73,
+    4.09
+   ],
+   [
+    "quanto",
+    4.09,
+    4.66
+   ],
+   [
+    "possa",
+    4.66,
+    4.96
+   ],
+   [
+    "essere",
+    4.96,
+    5.24
+   ],
+   [
+    "complicato.",
+    5.24,
+    6.12
+   ],
+   [
+    "Nei",
+    6.12,
+    6.36
+   ],
+   [
+    "centri",
+    6.36,
+    6.71
+   ],
+   [
+    "storici",
+    6.71,
+    7.18
+   ],
+   [
+    "i",
+    7.18,
+    7.24
+   ],
+   [
+    "pannelli",
+    7.24,
+    7.83
+   ],
+   [
+    "tradizionali",
+    7.83,
+    8.71
+   ],
+   [
+    "possono",
+    8.71,
+    9.05
+   ],
+   [
+    "risultare",
+    9.05,
+    9.65
+   ],
+   [
+    "troppo",
+    9.65,
+    10.18
+   ],
+   [
+    "invasivi,",
+    10.18,
+    11.24
+   ],
+   [
+    "cambiano",
+    11.24,
+    11.36
+   ],
+   [
+    "l'estetica",
+    11.36,
+    11.95
+   ],
+   [
+    "del",
+    11.95,
+    12.15
+   ],
+   [
+    "tetto",
+    12.15,
+    12.48
+   ],
+   [
+    "e",
+    12.48,
+    12.572
+   ],
+   [
+    "spesso",
+    12.572,
+    12.94
+   ],
+   [
+    "non",
+    12.94,
+    13.14
+   ],
+   [
+    "si",
+    13.14,
+    13.26
+   ],
+   [
+    "adattano",
+    13.26,
+    13.83
+   ],
+   [
+    "alle",
+    13.83,
+    14.13
+   ],
+   [
+    "coperture",
+    14.13,
+    14.71
+   ],
+   [
+    "in",
+    14.71,
+    14.8
+   ],
+   [
+    "coppo.",
+    14.8,
+    15.44
+   ],
+   [
+    "Da",
+    15.44,
+    15.76
+   ],
+   [
+    "oggi",
+    15.76,
+    16.42
+   ],
+   [
+    "però",
+    16.42,
+    16.72
+   ],
+   [
+    "puoi",
+    16.72,
+    17.0
+   ],
+   [
+    "produrre",
+    17.0,
+    17.56
+   ],
+   [
+    "energia",
+    17.56,
+    18.05
+   ],
+   [
+    "senza",
+    18.05,
+    18.4
+   ],
+   [
+    "pannelli",
+    18.4,
+    18.95
+   ],
+   [
+    "solari",
+    18.95,
+    19.38
+   ],
+   [
+    "a",
+    19.38,
+    19.45
+   ],
+   [
+    "vista.",
+    19.45,
+    20.18
+   ],
+   [
+    "Con",
+    20.18,
+    20.273
+   ],
+   [
+    "il",
+    20.273,
+    20.36
+   ],
+   [
+    "coppo",
+    20.36,
+    20.71
+   ],
+   [
+    "fotovoltaico",
+    20.71,
+    21.38
+   ],
+   [
+    "Enersun",
+    21.38,
+    22.05
+   ],
+   [
+    "porti",
+    22.05,
+    22.54
+   ],
+   [
+    "il",
+    22.54,
+    22.69
+   ],
+   [
+    "fotovoltaico",
+    22.69,
+    23.46
+   ],
+   [
+    "sul",
+    23.46,
+    23.66
+   ],
+   [
+    "tuo",
+    23.66,
+    23.86
+   ],
+   [
+    "tetto",
+    23.86,
+    24.19
+   ],
+   [
+    "mantenendo",
+    24.19,
+    24.85
+   ],
+   [
+    "l'aspetto",
+    24.85,
+    25.43
+   ],
+   [
+    "dei",
+    25.43,
+    25.61
+   ],
+   [
+    "coppi",
+    25.61,
+    26.02
+   ],
+   [
+    "tradizionali.",
+    26.02,
+    26.95
+   ],
+   [
+    "Da",
+    26.95,
+    27.08
+   ],
+   [
+    "fuori",
+    27.08,
+    27.69
+   ],
+   [
+    "sembra",
+    27.69,
+    27.97
+   ],
+   [
+    "un",
+    27.97,
+    28.11
+   ],
+   [
+    "normale",
+    28.11,
+    28.66
+   ],
+   [
+    "coppo",
+    28.66,
+    28.93
+   ],
+   [
+    "in",
+    28.93,
+    29.2
+   ],
+   [
+    "cotto",
+    29.2,
+    29.47
+   ],
+   [
+    "ma",
+    29.47,
+    29.61
+   ],
+   [
+    "è",
+    29.61,
+    29.68
+   ],
+   [
+    "realizzato",
+    29.68,
+    30.43
+   ],
+   [
+    "in",
+    30.43,
+    30.53
+   ],
+   [
+    "vetro",
+    30.53,
+    31.025
+   ],
+   [
+    "temprato",
+    31.025,
+    31.52
+   ],
+   [
+    "ultra",
+    31.52,
+    31.88
+   ],
+   [
+    "resistente",
+    31.88,
+    32.6
+   ],
+   [
+    "e",
+    32.6,
+    32.729
+   ],
+   [
+    "trasforma",
+    32.729,
+    33.46
+   ],
+   [
+    "la",
+    33.46,
+    33.6
+   ],
+   [
+    "luce",
+    33.6,
+    33.88
+   ],
+   [
+    "del",
+    33.88,
+    34.09
+   ],
+   [
+    "sole",
+    34.09,
+    34.38
+   ],
+   [
+    "in",
+    34.38,
+    34.58
+   ],
+   [
+    "energia",
+    34.58,
+    35.02
+   ],
+   [
+    "per",
+    35.02,
+    35.23
+   ],
+   [
+    "la",
+    35.23,
+    35.37
+   ],
+   [
+    "tua",
+    35.37,
+    35.58
+   ],
+   [
+    "casa.",
+    35.58,
+    36.08
+   ],
+   [
+    "Così",
+    36.08,
+    36.36
+   ],
+   [
+    "il",
+    36.36,
+    36.5
+   ],
+   [
+    "tetto",
+    36.5,
+    36.94
+   ],
+   [
+    "conserva",
+    36.94,
+    37.42
+   ],
+   [
+    "la",
+    37.42,
+    37.56
+   ],
+   [
+    "sua",
+    37.56,
+    37.77
+   ],
+   [
+    "estetica",
+    37.77,
+    38.33
+   ],
+   [
+    "originale",
+    38.33,
+    39.12
+   ],
+   [
+    "e",
+    39.12,
+    39.26
+   ],
+   [
+    "tu",
+    39.26,
+    39.383
+   ],
+   [
+    "inizi",
+    39.383,
+    39.67
+   ],
+   [
+    "finalmente",
+    39.67,
+    40.31
+   ],
+   [
+    "a",
+    40.31,
+    40.404
+   ],
+   [
+    "ridurre",
+    40.404,
+    40.83
+   ],
+   [
+    "il",
+    40.83,
+    40.96
+   ],
+   [
+    "peso",
+    40.96,
+    41.23
+   ],
+   [
+    "delle",
+    41.23,
+    41.56
+   ],
+   [
+    "bollette.",
+    41.56,
+    42.37
+   ],
+   [
+    "Clicca",
+    42.37,
+    42.95
+   ],
+   [
+    "su",
+    42.95,
+    43.14
+   ],
+   [
+    "«Scopri",
+    43.14,
+    43.75
+   ],
+   [
+    "di",
+    43.75,
+    43.9
+   ],
+   [
+    "più»",
+    43.9,
+    44.19
+   ],
+   [
+    "e",
+    44.19,
+    44.28
+   ],
+   [
+    "richiedi",
+    44.28,
+    45.1
+   ],
+   [
+    "la",
+    45.1,
+    45.25
+   ],
+   [
+    "tua",
+    45.25,
+    45.36
+   ],
+   [
+    "consulenza",
+    45.36,
+    45.94
+   ],
+   [
+    "gratuita.",
+    45.94,
+    46.39
+   ]
+  ],
+  "grafiche": [
+   {
+    "t0": 0.15,
+    "t1": 2.75,
+    "testo": "Fotovoltaico in\n[centro storico]?",
+    "y": 0.7
+   },
+   {
+    "t0": 18.0,
+    "t1": 19.95,
+    "testo": "Senza [pannelli]\na vista"
+   },
+   {
+    "t0": 20.1,
+    "t1": 22.0,
+    "testo": "Con il coppo fotovoltaico\n[Enersun]"
+   },
+   {
+    "t0": 30.4,
+    "t1": 31.45,
+    "testo": "Vetro\n[temprato]"
+   }
+  ],
+  "stili": {
+   "sub": {
+    "font": "../../kit/font/BarlowCondensed-SemiBold.ttf",
+    "size": 66,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "box": [
+     0,
+     0,
+     0,
+     150
+    ],
+    "radius": 10,
+    "pad": [
+     30,
+     14
+    ],
+    "sottolinea_attiva": [
+     255,
+     206,
+     64,
+     255
+    ],
+    "y": 0.72,
+    "maxw": 0.8,
+    "interlinea": 1.12
+   },
+   "grafica": {
+    "font": "../../kit/font/BarlowCondensed-ExtraBold.ttf",
+    "size": 112,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "chiave": [
+     255,
+     206,
+     64,
+     255
+    ],
+    "box": [
+     10,
+     12,
+     18,
+     200
+    ],
+    "barra": [
+     255,
+     206,
+     64,
+     255
+    ],
+    "radius": 2,
+    "pad": [
+     40,
+     18
+    ],
+    "interlinea": 1.0,
+    "y": 0.22
+   }
+  },
+  "escludi": [
+   [
+    44.6,
+    48.7
+   ],
+   [
+    6.890000000000001,
+    9.21
+   ],
+   [
+    11.01,
+    12.98
+   ],
+   [
+    23.509999999999998,
+    25.11
+   ],
+   [
+    31.419999999999998,
+    32.55
+   ],
+   [
+    33.74,
+    35.34
+   ],
+   [
+    40.61,
+    42.87
+   ]
+  ],
+  "opzioni": {
+   "sale": 0,
+   "scala0": 1.0,
+   "fade_in": 0.45,
+   "max_parole": 7,
+   "max_car": 38,
+   "elementi": [
+    {
+     "tipo": "vignetta",
+     "forza": 0.7
+    },
+    {
+     "tipo": "sottopancia",
+     "t0": 3.0,
+     "t1": 5.9,
+     "testo": "Centro storico · vincoli",
+     "y": 0.57,
+     "fondo": [
+      10,
+      12,
+      18,
+      230
+     ],
+     "colore": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      206,
+      64,
+      255
+     ]
+    },
+    {
+     "tipo": "barrato",
+     "t0": 6.99,
+     "t1": 9.21,
+     "testo": "Pannelli tradizionali",
+     "y": 0.57
+    },
+    {
+     "tipo": "sottopancia",
+     "t0": 11.11,
+     "t1": 12.98,
+     "testo": "L'estetica del tetto",
+     "y": 0.57,
+     "fondo": [
+      10,
+      12,
+      18,
+      230
+     ],
+     "colore": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      206,
+      64,
+      255
+     ]
+    },
+    {
+     "tipo": "sottopancia",
+     "t0": 23.61,
+     "t1": 25.11,
+     "testo": "Sul tuo tetto",
+     "y": 0.57,
+     "fondo": [
+      10,
+      12,
+      18,
+      230
+     ],
+     "colore": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      206,
+      64,
+      255
+     ]
+    },
+    {
+     "tipo": "flash",
+     "t0": 31.52,
+     "dur": 0.15
+    },
+    {
+     "tipo": "fascia",
+     "t0": 31.52,
+     "t1": 32.55,
+     "testo": "ULTRA RESISTENTE",
+     "y": 0.42
+    },
+    {
+     "tipo": "sottopancia",
+     "t0": 33.84,
+     "t1": 35.34,
+     "testo": "Dal sole all’energia",
+     "y": 0.57,
+     "fondo": [
+      10,
+      12,
+      18,
+      230
+     ],
+     "colore": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      206,
+      64,
+      255
+     ]
+    },
+    {
+     "tipo": "sottopancia",
+     "t0": 40.71,
+     "t1": 42.87,
+     "testo": "Peso delle bollette",
+     "y": 0.57,
+     "fondo": [
+      10,
+      12,
+      18,
+      230
+     ],
+     "colore": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      206,
+      64,
+      255
+     ]
+    }
+   ]
+  }
+ },
+ "audio": {
+  "mix": "../../materiali/sergio/finali/V6.mp4"
+ }
+}

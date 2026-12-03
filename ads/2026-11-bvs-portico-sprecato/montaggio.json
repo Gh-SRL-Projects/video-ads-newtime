@@ -1,0 +1,807 @@
+{
+ "uscita": "video/2026-11-bvs-portico-sprecato_v1",
+ "grade": "eq=contrast=1.04:saturation=1.04",
+ "tagli": [
+  {
+   "src": "lavoro/clip/c201.mp4",
+   "in": 0.0,
+   "dur": 0.8,
+   "speed": 0.25,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c201.mp4",
+   "in": 0.2,
+   "dur": 6.8,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c212.mp4",
+   "in": 0.45,
+   "dur": 3.59,
+   "telefono": 2
+  },
+  {
+   "src": "../../materiali-bvs/installazione_polverelli_drone_9x16.mp4",
+   "in": 43.0,
+   "dur": 3.71,
+   "transizione": {
+    "tipo": "fade",
+    "dur": 0.3
+   },
+   "grade": "eq=brightness=-0.13:saturation=0.75:contrast=1.05,colorbalance=bs=0.10:bm=0.05:rs=-0.04"
+  },
+  {
+   "src": "lavoro/clip/c213.mp4",
+   "in": 0.75,
+   "dur": 11.29,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c214.mp4",
+   "in": 0.0,
+   "dur": 9.05,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c205.mp4",
+   "in": 0.4,
+   "dur": 3.64,
+   "telefono": 2
+  },
+  {
+   "src": "../../materiali-bvs/timelapse_parmigiani_9x16.mp4",
+   "in": 5.0,
+   "dur": 4.3,
+   "speed": 10.0,
+   "transizione": {
+    "tipo": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "src": "../../materiali-bvs/installazione_polverelli_osmo_9x16.mp4",
+   "in": 80.0,
+   "dur": 2.47,
+   "zoom": 0.05
+  },
+  {
+   "src": "../../materiali-bvs/fabbrica_budrio_9x16.mp4",
+   "in": 0.5,
+   "dur": 1.75
+  },
+  {
+   "src": "../../materiali-bvs/fabbrica_budrio_9x16.mp4",
+   "in": 22.0,
+   "dur": 3.14
+  },
+  {
+   "src": "../../materiali-bvs/installazione_polverelli_drone_9x16.mp4",
+   "in": 50.0,
+   "dur": 3.26
+  }
+ ],
+ "stili": {
+  "grafica": {
+   "font": "../../kit/font/Poppins-Bold.ttf",
+   "size": 64,
+   "colore": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "accento": [
+    51,
+    153,
+    196,
+    255
+   ],
+   "contorno": [
+    6,
+    [
+     0,
+     0,
+     0,
+     160
+    ]
+   ],
+   "ombra": 150,
+   "y": 0.2,
+   "maxw": 0.84,
+   "interlinea": 1.12,
+   "sale": 24
+  }
+ },
+ "testi": [
+  {
+   "t0": 22.9,
+   "t1": 26.0,
+   "testo": "Fino al [33%] di risparmio\nsul riscaldamento",
+   "stile": "grafica",
+   "fade": 0.4
+  },
+  {
+   "t0": 39.13,
+   "t1": 42.93,
+   "testo": "Installate in\n[una giornata]",
+   "stile": "grafica",
+   "fade": 0.4
+  }
+ ],
+ "cartello": {
+  "fondo": [
+   28,
+   36,
+   52,
+   255
+  ],
+  "logo": "../../brand/bvs/logo/logo_bvs_bianco.png",
+  "larghezza_logo": 0.6,
+  "y_logo": 0.15,
+  "font": "../../kit/font/Poppins-SemiBold.ttf",
+  "font_bold": "../../kit/font/Poppins-Bold.ttf",
+  "size_punti": 46,
+  "size_bottone": 48,
+  "accento": [
+   51,
+   153,
+   196,
+   255
+  ],
+  "testo": [
+   255,
+   255,
+   255,
+   255
+  ],
+  "bottone": "Richiedi il preventivo gratuito",
+  "freccia": false,
+  "transizione": {
+   "tipo": "fade",
+   "dur": 0.4
+  },
+  "punti": [
+   "Su misura, dalla nostra fabbrica",
+   "Vetro temperato da 10 mm",
+   "20 anni di garanzia sui vetri"
+  ],
+  "dur": 3.8,
+  "video": {
+   "src": "../../materiali-bvs/installazione_polverelli_osmo_9x16.mp4",
+   "in": 20.0,
+   "sfocatura": 9,
+   "scurisci": 0.1,
+   "velo": 0.72
+  }
+ },
+ "livello": {
+  "parole": [
+   [
+    "Ogni",
+    0.22,
+    0.48
+   ],
+   [
+    "inverno,",
+    0.48,
+    1.5
+   ],
+   [
+    "la",
+    1.5,
+    1.7
+   ],
+   [
+    "stessa",
+    1.7,
+    2.2
+   ],
+   [
+    "storia.",
+    2.2,
+    2.84
+   ],
+   [
+    "Ecco.",
+    2.84,
+    3.52
+   ],
+   [
+    "Finalmente",
+    3.52,
+    3.8
+   ],
+   [
+    "pulito.",
+    3.8,
+    4.25
+   ],
+   [
+    "No...",
+    6.6,
+    6.92
+   ],
+   [
+    "no,",
+    6.92,
+    7.12
+   ],
+   [
+    "no,",
+    7.12,
+    7.28
+   ],
+   [
+    "no.",
+    7.28,
+    8.1
+   ],
+   [
+    "Lo",
+    8.1,
+    8.32
+   ],
+   [
+    "ripulisci",
+    8.32,
+    8.82
+   ],
+   [
+    "domani?",
+    8.82,
+    9.52
+   ],
+   [
+    "Tanto",
+    9.52,
+    10.02
+   ],
+   [
+    "domani",
+    10.02,
+    10.36
+   ],
+   [
+    "piove",
+    10.36,
+    10.64
+   ],
+   [
+    "di",
+    10.64,
+    10.98
+   ],
+   [
+    "nuovo.",
+    10.98,
+    11.4
+   ],
+   [
+    "Poi,",
+    11.4,
+    12.08
+   ],
+   [
+    "una",
+    12.08,
+    12.42
+   ],
+   [
+    "sera,",
+    12.42,
+    13.04
+   ],
+   [
+    "siamo",
+    13.04,
+    13.24
+   ],
+   [
+    "andati",
+    13.24,
+    13.54
+   ],
+   [
+    "a",
+    13.54,
+    13.74
+   ],
+   [
+    "cena",
+    13.74,
+    13.9
+   ],
+   [
+    "da",
+    13.9,
+    14.12
+   ],
+   [
+    "amici.",
+    14.12,
+    14.57
+   ],
+   [
+    "Ma",
+    15.34,
+    15.66
+   ],
+   [
+    "qui",
+    15.66,
+    16.24
+   ],
+   [
+    "non",
+    16.24,
+    16.58
+   ],
+   [
+    "entra",
+    16.58,
+    16.76
+   ],
+   [
+    "niente?",
+    16.76,
+    17.36
+   ],
+   [
+    "Niente.",
+    17.36,
+    18.3
+   ],
+   [
+    "Né",
+    18.3,
+    18.5
+   ],
+   [
+    "pioggia,",
+    18.5,
+    19.16
+   ],
+   [
+    "né",
+    19.16,
+    19.42
+   ],
+   [
+    "foglie.",
+    19.42,
+    19.7
+   ],
+   [
+    "E",
+    19.7,
+    19.78
+   ],
+   [
+    "d'inverno",
+    19.78,
+    20.6
+   ],
+   [
+    "ci",
+    20.6,
+    20.94
+   ],
+   [
+    "state?",
+    20.94,
+    21.39
+   ],
+   [
+    "Sempre.",
+    23.18,
+    23.8
+   ],
+   [
+    "E",
+    23.8,
+    23.94
+   ],
+   [
+    "in",
+    23.94,
+    24.22
+   ],
+   [
+    "casa",
+    24.22,
+    24.68
+   ],
+   [
+    "spendiamo",
+    24.68,
+    25.16
+   ],
+   [
+    "meno",
+    25.16,
+    25.3
+   ],
+   [
+    "di",
+    25.3,
+    25.5
+   ],
+   [
+    "riscaldamento.",
+    25.5,
+    26.38
+   ],
+   [
+    "E",
+    26.38,
+    26.74
+   ],
+   [
+    "noi",
+    26.74,
+    27.76
+   ],
+   [
+    "lì",
+    27.76,
+    28.0
+   ],
+   [
+    "fuori",
+    28.0,
+    28.28
+   ],
+   [
+    "a",
+    28.28,
+    28.42
+   ],
+   [
+    "spazzare.",
+    28.42,
+    28.87
+   ],
+   [
+    "A",
+    29.72,
+    29.86
+   ],
+   [
+    "chi",
+    29.86,
+    30.0
+   ],
+   [
+    "vi",
+    30.0,
+    30.26
+   ],
+   [
+    "siete",
+    30.26,
+    30.48
+   ],
+   [
+    "rivolti?",
+    30.48,
+    31.52
+   ],
+   [
+    "Belle",
+    31.52,
+    31.76
+   ],
+   [
+    "Vetrate",
+    31.76,
+    32.2
+   ],
+   [
+    "Scorrevoli.",
+    32.2,
+    33.18
+   ],
+   [
+    "Su",
+    33.18,
+    33.38
+   ],
+   [
+    "misura,",
+    33.38,
+    33.89
+   ],
+   [
+    "montate",
+    33.89,
+    34.4
+   ],
+   [
+    "in",
+    34.4,
+    34.56
+   ],
+   [
+    "una",
+    34.56,
+    34.76
+   ],
+   [
+    "giornata.",
+    34.76,
+    35.48
+   ],
+   [
+    "Un",
+    35.48,
+    35.66
+   ],
+   [
+    "altro",
+    35.66,
+    35.82
+   ],
+   [
+    "inverno",
+    35.82,
+    36.28
+   ],
+   [
+    "così?",
+    36.28,
+    37.22
+   ],
+   [
+    "No.",
+    37.22,
+    38.1
+   ],
+   [
+    "Domani",
+    38.1,
+    38.36
+   ],
+   [
+    "li",
+    38.36,
+    38.5
+   ],
+   [
+    "chiamo.",
+    38.5,
+    38.95
+   ],
+   [
+    "Non",
+    43.26,
+    43.62
+   ],
+   [
+    "passare",
+    43.62,
+    43.96
+   ],
+   [
+    "un",
+    43.96,
+    44.14
+   ],
+   [
+    "altro",
+    44.14,
+    44.32
+   ],
+   [
+    "inverno",
+    44.32,
+    44.86
+   ],
+   [
+    "così.",
+    44.86,
+    45.56
+   ],
+   [
+    "Belle",
+    45.56,
+    45.8
+   ],
+   [
+    "Vetrate",
+    45.8,
+    46.24
+   ],
+   [
+    "Scorrevoli",
+    46.24,
+    46.86
+   ],
+   [
+    "le",
+    46.86,
+    47.24
+   ],
+   [
+    "produce",
+    47.24,
+    47.48
+   ],
+   [
+    "nella",
+    47.48,
+    47.68
+   ],
+   [
+    "sua",
+    47.68,
+    47.96
+   ],
+   [
+    "fabbrica,",
+    47.96,
+    48.66
+   ],
+   [
+    "una",
+    48.66,
+    48.88
+   ],
+   [
+    "per",
+    48.88,
+    49.14
+   ],
+   [
+    "una,",
+    49.14,
+    49.5
+   ],
+   [
+    "su",
+    49.5,
+    49.72
+   ],
+   [
+    "misura.",
+    49.72,
+    50.44
+   ],
+   [
+    "Le",
+    50.44,
+    50.6
+   ],
+   [
+    "hanno",
+    50.6,
+    50.76
+   ],
+   [
+    "già",
+    50.76,
+    50.94
+   ],
+   [
+    "scelte",
+    50.94,
+    51.3
+   ],
+   [
+    "oltre",
+    51.3,
+    51.9
+   ],
+   [
+    "30.000",
+    51.9,
+    52.42
+   ],
+   [
+    "famiglie",
+    52.42,
+    52.76
+   ],
+   [
+    "in",
+    52.76,
+    53.14
+   ],
+   [
+    "Italia.",
+    53.14,
+    53.72
+   ],
+   [
+    "Richiedi",
+    53.72,
+    54.08
+   ],
+   [
+    "il",
+    54.08,
+    54.34
+   ],
+   [
+    "preventivo",
+    54.34,
+    54.8
+   ],
+   [
+    "gratuito.",
+    54.8,
+    55.25
+   ]
+  ],
+  "grafiche": [],
+  "stili": {
+   "sub": {
+    "font": "../../kit/font/Poppins-SemiBold.ttf",
+    "size": 48,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "colore_attiva": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "contorno": [
+     5,
+     [
+      0,
+      0,
+      0,
+      170
+     ]
+    ],
+    "y": 0.64,
+    "y_45": 0.79,
+    "maxw": 0.8,
+    "interlinea": 1.15
+   },
+   "grafica": {
+    "font": "../../kit/font/Poppins-Bold.ttf",
+    "size": 80,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "chiave": [
+     51,
+     153,
+     196,
+     255
+    ],
+    "contorno": [
+     7,
+     [
+      0,
+      0,
+      0,
+      150
+     ]
+    ],
+    "y": 0.22
+   }
+  },
+  "escludi": [],
+  "opzioni": {
+   "sale": 18,
+   "scala0": 0.97,
+   "fade_in": 0.2,
+   "max_parole": 6,
+   "max_car": 34,
+   "min_parole": 1
+  }
+ },
+ "audio": {
+  "mix": "lavoro/mix.wav"
+ }
+}

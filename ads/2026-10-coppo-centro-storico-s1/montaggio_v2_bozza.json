@@ -1,0 +1,248 @@
+{
+ "uscita": "lavoro/bozza_v2",
+ "fade": 0.5,
+ "tagli": [
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Italy_s_Golden_Energy_Dawn.mp4",
+   "in": 0,
+   "dur": 4.05,
+   "zoom": 0.05
+  },
+  {
+   "src": "lavoro/c22_moto.mp4",
+   "in": 0,
+   "dur": 4.5
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260706151610_0198_D_A001.MP4",
+   "in": 4,
+   "dur": 2.65,
+   "zoom": 0.06
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Test Resistenza/Coppo resistenza grandine/DJI/DJI_20260909112349_0203_D_A001.MP4",
+   "in": 10.2,
+   "dur": 3.75
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Golden_Sun,_Amber_Glow.mp4",
+   "in": 0,
+   "dur": 3.9,
+   "speed": 2.0
+  },
+  {
+   "src": "lavoro/c67_moto.mp4",
+   "in": 0,
+   "dur": 6.8
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260716145440_0049_D_A001.MP4",
+   "in": 3,
+   "dur": 2.5,
+   "zoom": 0.04
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260716145536_0050_D_A001.MP4",
+   "in": 1,
+   "dur": 2.5,
+   "zoom": 0.04
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260716145652_0051_D_A001.MP4",
+   "in": 4,
+   "dur": 2.45,
+   "zoom": 0.04
+  },
+  {
+   "src": "lavoro/c9_talk_ls.mp4",
+   "in": 0,
+   "dur": 2.85
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Italy_s_Golden_Energy_Dawn.mp4",
+   "in": 6.3,
+   "dur": 1.05,
+   "speed": 0.55,
+   "zoom": 0.03
+  }
+ ],
+ "stili": {
+  "sub": {
+   "font": "../../kit/font/Poppins-SemiBold.ttf",
+   "size": 50,
+   "colore": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "accento": [
+    234,
+    91,
+    40,
+    255
+   ],
+   "box": [
+    22,
+    32,
+    56,
+    225
+   ],
+   "barra": [
+    234,
+    91,
+    40,
+    255
+   ],
+   "pad": [
+    38,
+    20
+   ],
+   "radius": 18,
+   "y": 0.64,
+   "maxw": 0.78,
+   "sale": 26
+  },
+  "grafica": {
+   "font": "../../kit/font/Poppins-ExtraBold.ttf",
+   "size": 70,
+   "colore": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "accento": [
+    234,
+    91,
+    40,
+    255
+   ],
+   "interlinea": 1.1,
+   "y": 0.2,
+   "maxw": 0.82,
+   "sale": 34,
+   "box": [
+    22,
+    32,
+    56,
+    215
+   ],
+   "barra": [
+    234,
+    91,
+    40,
+    255
+   ],
+   "pad": [
+    44,
+    26
+   ],
+   "radius": 22
+  }
+ },
+ "testi": [
+  {
+   "t0": 0.35,
+   "t1": 4.0,
+   "stile": "sub",
+   "testo": "Vivi in [centro storico] e i vincoli\nti bloccano il fotovoltaico?"
+  },
+  {
+   "t0": 4.2,
+   "t1": 8.5,
+   "stile": "grafica",
+   "testo": "[Coppo Fotovoltaico]\nEnersun",
+   "y": 0.14
+  },
+  {
+   "t0": 8.6,
+   "t1": 11.15,
+   "stile": "sub",
+   "testo": "Da fuori è identico\na un normale [coppo in cotto]"
+  },
+  {
+   "t0": 11.25,
+   "t1": 14.9,
+   "stile": "grafica",
+   "testo": "Vetro temprato\n[ultra resistente]"
+  },
+  {
+   "t0": 15.0,
+   "t1": 18.8,
+   "stile": "sub",
+   "testo": "capace di trasformare la [luce del sole]\nin energia per casa tua."
+  },
+  {
+   "t0": 18.9,
+   "t1": 21.3,
+   "stile": "sub",
+   "testo": "Così il tetto mantiene\nlo [stesso aspetto] di sempre,"
+  },
+  {
+   "t0": 21.35,
+   "t1": 23.65,
+   "stile": "sub",
+   "testo": "[senza pannelli solari] a vista,"
+  },
+  {
+   "t0": 23.75,
+   "t1": 25.6,
+   "stile": "sub",
+   "testo": "ma ti aiuta a [risparmiare]\nin bolletta."
+  },
+  {
+   "t0": 25.7,
+   "t1": 27.6,
+   "stile": "sub",
+   "testo": "E anche l'installazione è [semplice]"
+  },
+  {
+   "t0": 27.7,
+   "t1": 33.0,
+   "stile": "grafica",
+   "testo": "Si posa sui coppi esistenti\n[senza forare] la copertura",
+   "y": 0.16
+  },
+  {
+   "t0": 33.15,
+   "t1": 35.9,
+   "stile": "sub",
+   "testo": "Vuoi scoprire se puoi installarlo\nanche sul [tuo tetto]?"
+  }
+ ],
+ "audio": {
+  "voce": "voce/voce_take1.mp3",
+  "musica": "voce/musica.mp3",
+  "voce_offset": 0.3,
+  "volume_musica": 0.22
+ },
+ "cartello": {
+  "dur": 3.4,
+  "fondo": [
+   22,
+   32,
+   56,
+   255
+  ],
+  "accento": [
+   234,
+   91,
+   40,
+   255
+  ],
+  "logo": "../../brand/enersun/logo/logo-bianco.png",
+  "larghezza_logo": 0.6,
+  "y_logo": 0.33,
+  "font": "../../kit/font/Poppins-SemiBold.ttf",
+  "font_bold": "../../kit/font/Poppins-Bold.ttf",
+  "size_punti": 44,
+  "punti": [
+   "Aspetto del coppo in cotto",
+   "Vetro temprato",
+   "Posa senza forare"
+  ],
+  "bottone": "Scopri di più",
+  "sotto": "Consulenza gratuita"
+ }
+}

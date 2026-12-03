@@ -1,0 +1,14 @@
+[Script Info]
+; Scritte informative (massimo due per ad). Copia in scritte.ass, accanto alle clip, e modifica tempi e testi.
+; Per il formato 4:5 cambia PlayResY in 1350 e MarginV in 160.
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Info,Arial,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00111111,-1,0,0,0,100,100,1,0,3,16,0,7,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:03.00,0:00:05.50,Info,,0,0,0,,{\fad(150,150)}CIFRA CHIAVE\N{\fs34}condizione o fonte

@@ -1,0 +1,928 @@
+{
+ "uscita": "video/2026-10-coppo-broll-script4",
+ "grade": "eq=contrast=1.06:saturation=1.02,colorbalance=bs=0.02:bh=-0.02",
+ "tagli": [
+  {
+   "src": "../../materiali/sergio/clip/1020_5ebd7887.mp4",
+   "in": 0.0,
+   "telefono": 3,
+   "zoom": 0.04,
+   "dur": 5.0
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Italy_s_Golden_Energy_Dawn.mp4",
+   "in": 1.0,
+   "zoom": 0.05,
+   "telefono": 3,
+   "transizione": {
+    "tipo": "fade",
+    "dur": 0.3
+   },
+   "dur": 4.9
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/T1.mp4",
+   "in": 0.0,
+   "speed": 0.94,
+   "transizione": {
+    "tipo": "fadeblack",
+    "dur": 0.35
+   },
+   "dur": 5.3
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/T2.mp4",
+   "in": 0.0,
+   "speed": 0.88,
+   "transizione": {
+    "tipo": "dissolve",
+    "dur": 0.3
+   },
+   "dur": 5.7
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/R3.mp4",
+   "in": 0.0,
+   "transizione": {
+    "tipo": "fadewhite",
+    "dur": 0.2
+   },
+   "dur": 5.0
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/T3.mp4",
+   "in": 0.0,
+   "speed": 1.07,
+   "transizione": {
+    "tipo": "fadeblack",
+    "dur": 0.3
+   },
+   "dur": 5.6
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260716145440_0049_D_A001.MP4",
+   "in": 1.0,
+   "zoom": 0.04,
+   "telefono": 2,
+   "transizione": {
+    "tipo": "dissolve",
+    "dur": 0.3
+   },
+   "dur": 5.9
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/T1r.mp4",
+   "in": 0.0,
+   "speed": 0.8,
+   "transizione": {
+    "tipo": "fadeblack",
+    "dur": 0.35
+   },
+   "dur": 6.22
+  }
+ ],
+ "stili": {},
+ "testi": [],
+ "cartello": null,
+ "livello": {
+  "parole": [
+   [
+    "Abiti",
+    0.08,
+    0.28
+   ],
+   [
+    "in",
+    0.28,
+    0.39
+   ],
+   [
+    "centro",
+    0.39,
+    0.73
+   ],
+   [
+    "storico",
+    0.73,
+    1.13
+   ],
+   [
+    "in",
+    1.13,
+    1.895
+   ],
+   [
+    "Emilia-Romagna?",
+    1.895,
+    2.66
+   ],
+   [
+    "Per",
+    2.66,
+    2.696
+   ],
+   [
+    "chi",
+    2.696,
+    2.74
+   ],
+   [
+    "vive",
+    2.74,
+    3.0
+   ],
+   [
+    "in",
+    3.0,
+    3.16
+   ],
+   [
+    "un",
+    3.16,
+    3.32
+   ],
+   [
+    "borgo",
+    3.32,
+    3.72
+   ],
+   [
+    "o",
+    3.72,
+    3.8
+   ],
+   [
+    "in",
+    3.8,
+    3.99
+   ],
+   [
+    "una",
+    3.99,
+    4.2
+   ],
+   [
+    "zona",
+    4.2,
+    4.52
+   ],
+   [
+    "vincolata,",
+    4.52,
+    5.38
+   ],
+   [
+    "installare",
+    5.38,
+    6.01
+   ],
+   [
+    "i",
+    6.01,
+    6.07
+   ],
+   [
+    "pannelli",
+    6.07,
+    6.57
+   ],
+   [
+    "fotovoltaici",
+    6.57,
+    7.3
+   ],
+   [
+    "tradizionali",
+    7.3,
+    8.14
+   ],
+   [
+    "può",
+    8.14,
+    8.29
+   ],
+   [
+    "essere",
+    8.29,
+    8.59
+   ],
+   [
+    "complicato.",
+    8.59,
+    9.72
+   ],
+   [
+    "Per",
+    9.72,
+    9.8
+   ],
+   [
+    "questo",
+    9.8,
+    9.96
+   ],
+   [
+    "nasce",
+    9.96,
+    10.36
+   ],
+   [
+    "il",
+    10.36,
+    10.56
+   ],
+   [
+    "coppo",
+    10.56,
+    10.92
+   ],
+   [
+    "fotovoltaico",
+    10.92,
+    11.78
+   ],
+   [
+    "Enersun:",
+    11.78,
+    12.64
+   ],
+   [
+    "l'unica",
+    12.64,
+    13.08
+   ],
+   [
+    "soluzione",
+    13.08,
+    13.68
+   ],
+   [
+    "fotovoltaica",
+    13.68,
+    14.45
+   ],
+   [
+    "pensata",
+    14.45,
+    14.9
+   ],
+   [
+    "per",
+    14.9,
+    15.17
+   ],
+   [
+    "produrre",
+    15.17,
+    15.62
+   ],
+   [
+    "energia",
+    15.62,
+    16.08
+   ],
+   [
+    "nei",
+    16.08,
+    16.33
+   ],
+   [
+    "centri",
+    16.33,
+    16.73
+   ],
+   [
+    "storici.",
+    16.73,
+    17.86
+   ],
+   [
+    "Si",
+    17.86,
+    17.899
+   ],
+   [
+    "integra",
+    17.899,
+    18.02
+   ],
+   [
+    "con",
+    18.02,
+    18.21
+   ],
+   [
+    "la",
+    18.21,
+    18.34
+   ],
+   [
+    "copertura",
+    18.34,
+    18.91
+   ],
+   [
+    "esistente,",
+    18.91,
+    19.62
+   ],
+   [
+    "mantiene",
+    19.62,
+    20.13
+   ],
+   [
+    "l'aspetto",
+    20.13,
+    20.75
+   ],
+   [
+    "dei",
+    20.75,
+    20.9
+   ],
+   [
+    "coppi",
+    20.9,
+    21.22
+   ],
+   [
+    "tradizionali",
+    21.22,
+    22.08
+   ],
+   [
+    "e",
+    22.08,
+    22.146
+   ],
+   [
+    "non",
+    22.146,
+    22.3
+   ],
+   [
+    "crea",
+    22.3,
+    22.51
+   ],
+   [
+    "l'impatto",
+    22.51,
+    23.04
+   ],
+   [
+    "visivo",
+    23.04,
+    23.45
+   ],
+   [
+    "dei",
+    23.45,
+    23.53
+   ],
+   [
+    "pannelli",
+    23.53,
+    23.98
+   ],
+   [
+    "solari",
+    23.98,
+    24.32
+   ],
+   [
+    "a",
+    24.32,
+    24.473
+   ],
+   [
+    "vista.",
+    24.473,
+    25.0
+   ],
+   [
+    "Così",
+    25.0,
+    25.17
+   ],
+   [
+    "il",
+    25.17,
+    25.3
+   ],
+   [
+    "tuo",
+    25.3,
+    25.49
+   ],
+   [
+    "tetto",
+    25.49,
+    25.81
+   ],
+   [
+    "conserva",
+    25.81,
+    26.32
+   ],
+   [
+    "la",
+    26.32,
+    26.45
+   ],
+   [
+    "sua",
+    26.45,
+    26.64
+   ],
+   [
+    "estetica",
+    26.64,
+    27.15
+   ],
+   [
+    "originale,",
+    27.15,
+    27.86
+   ],
+   [
+    "ma",
+    27.86,
+    27.99
+   ],
+   [
+    "inizia",
+    27.99,
+    28.38
+   ],
+   [
+    "finalmente",
+    28.38,
+    29.03
+   ],
+   [
+    "a",
+    29.03,
+    29.125
+   ],
+   [
+    "produrre",
+    29.125,
+    29.61
+   ],
+   [
+    "energia",
+    29.61,
+    30.06
+   ],
+   [
+    "per",
+    30.06,
+    30.25
+   ],
+   [
+    "la",
+    30.25,
+    30.38
+   ],
+   [
+    "tua",
+    30.38,
+    30.57
+   ],
+   [
+    "casa.",
+    30.57,
+    31.52
+   ],
+   [
+    "E",
+    31.52,
+    31.536
+   ],
+   [
+    "grazie",
+    31.536,
+    31.6
+   ],
+   [
+    "al",
+    31.6,
+    31.7
+   ],
+   [
+    "fissaggio",
+    31.7,
+    32.26
+   ],
+   [
+    "senza",
+    32.26,
+    32.57
+   ],
+   [
+    "fori,",
+    32.57,
+    32.94
+   ],
+   [
+    "l'installazione",
+    32.94,
+    33.88
+   ],
+   [
+    "è",
+    33.88,
+    33.97
+   ],
+   [
+    "semplice",
+    33.97,
+    34.44
+   ],
+   [
+    "e",
+    34.44,
+    34.5
+   ],
+   [
+    "pensata",
+    34.5,
+    34.94
+   ],
+   [
+    "per",
+    34.94,
+    35.13
+   ],
+   [
+    "non",
+    35.13,
+    35.32
+   ],
+   [
+    "stravolgere",
+    35.32,
+    36.01
+   ],
+   [
+    "la",
+    36.01,
+    36.13
+   ],
+   [
+    "copertura.",
+    36.13,
+    36.58
+   ],
+   [
+    "Vuoi",
+    37.46,
+    37.54
+   ],
+   [
+    "scoprire",
+    37.54,
+    37.71
+   ],
+   [
+    "se",
+    37.71,
+    37.83
+   ],
+   [
+    "è",
+    37.83,
+    37.89
+   ],
+   [
+    "adatto",
+    37.89,
+    38.24
+   ],
+   [
+    "al",
+    38.24,
+    38.36
+   ],
+   [
+    "tuo",
+    38.36,
+    38.54
+   ],
+   [
+    "tetto?",
+    38.54,
+    39.38
+   ],
+   [
+    "Clicca",
+    39.38,
+    39.46
+   ],
+   [
+    "su",
+    39.46,
+    39.58
+   ],
+   [
+    "«Scopri",
+    39.58,
+    39.97
+   ],
+   [
+    "di",
+    39.97,
+    40.1
+   ],
+   [
+    "più»",
+    40.1,
+    40.3
+   ],
+   [
+    "e",
+    40.3,
+    40.42
+   ],
+   [
+    "richiedi",
+    40.42,
+    40.89
+   ],
+   [
+    "una",
+    40.89,
+    41.09
+   ],
+   [
+    "consulenza",
+    41.09,
+    41.84
+   ],
+   [
+    "gratuita.",
+    41.84,
+    42.29
+   ]
+  ],
+  "grafiche": [
+   {
+    "t0": 0.1,
+    "t1": 2.55,
+    "testo": "Centro storico in\n[Emilia-Romagna]?",
+    "y": 0.68
+   },
+   {
+    "t0": 10.4,
+    "t1": 12.5,
+    "testo": "Coppo Fotovoltaico\n[Enersun]",
+    "y": 0.2
+   },
+   {
+    "t0": 31.8,
+    "t1": 34.2,
+    "testo": "Fissaggio\n[senza fori]",
+    "y": 0.2
+   }
+  ],
+  "stili": {
+   "sub": {
+    "font": "../../kit/font/SpaceGrotesk[wght].ttf",
+    "peso": 700,
+    "size": 58,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "colore_attiva": [
+     255,
+     190,
+     90,
+     255
+    ],
+    "ombra": 210,
+    "y": 0.8,
+    "y_45": 0.89,
+    "maxw": 0.8,
+    "interlinea": 1.12
+   },
+   "grafica": {
+    "font": "../../kit/font/SpaceGrotesk[wght].ttf",
+    "peso": 700,
+    "size": 82,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "chiave": [
+     255,
+     190,
+     90,
+     255
+    ],
+    "box": [
+     14,
+     16,
+     20,
+     215
+    ],
+    "bordo": [
+     255,
+     255,
+     255,
+     90
+    ],
+    "radius": 4,
+    "pad": [
+     46,
+     24
+    ],
+    "interlinea": 1.06,
+    "y": 0.2
+   }
+  },
+  "escludi": [
+   [
+    43.62,
+    43.62
+   ],
+   [
+    5.2,
+    9.8
+   ],
+   [
+    21.9,
+    24.7
+   ],
+   [
+    28.299999999999997,
+    31.3
+   ],
+   [
+    39.1,
+    43.62
+   ]
+  ],
+  "opzioni": {
+   "sale": 14,
+   "scala0": 0.97,
+   "fade_in": 0.35,
+   "max_parole": 6,
+   "max_car": 32,
+   "elementi": [
+    {
+     "tipo": "hud",
+     "t0": 0.0,
+     "t1": 37.4,
+     "colore": [
+      235,
+      240,
+      245
+     ]
+    },
+    {
+     "tipo": "sezione",
+     "t0": 5.3,
+     "t1": 9.8,
+     "y": 0.4,
+     "colore": [
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      190,
+      90
+     ],
+     "testo": "pannelli tradizionali complicato",
+     "etichette": [
+      [
+       5.9,
+       "PANNELLI TRADIZIONALI"
+      ],
+      [
+       8.4,
+       "COMPLICATO"
+      ]
+     ]
+    },
+    {
+     "tipo": "scansione",
+     "t0": 9.95,
+     "dur": 1.0,
+     "colore": [
+      235,
+      240,
+      245
+     ]
+    },
+    {
+     "tipo": "tag",
+     "t0": 15.5,
+     "t1": 17.3,
+     "testo": "VETRO TEMPRATO 5 MM",
+     "y": 0.16,
+     "colore": [
+      255,
+      190,
+      90
+     ]
+    },
+    {
+     "tipo": "tag",
+     "t0": 17.4,
+     "t1": 19.1,
+     "testo": "CELLA FOTOVOLTAICA",
+     "y": 0.16,
+     "colore": [
+      255,
+      190,
+      90
+     ]
+    },
+    {
+     "tipo": "tag",
+     "t0": 19.2,
+     "t1": 20.8,
+     "testo": "BACKSHEET - JUNCTION BOX",
+     "y": 0.16,
+     "colore": [
+      255,
+      190,
+      90
+     ]
+    },
+    {
+     "tipo": "tag",
+     "t0": 22.0,
+     "t1": 24.7,
+     "icona": "croce",
+     "testo": "NIENTE PANNELLI A VISTA",
+     "y": 0.62,
+     "colore": [
+      255,
+      190,
+      90
+     ]
+    },
+    {
+     "tipo": "flusso",
+     "t0": 28.4,
+     "t1": 31.3,
+     "y": 0.8,
+     "colore": [
+      255,
+      255,
+      255
+     ],
+     "accento": [
+      255,
+      190,
+      90
+     ],
+     "testo": "produrre energia casa",
+     "nodi": [
+      [
+       "sole",
+       "LUCE DEL SOLE"
+      ],
+      [
+       "cella",
+       "CELLA\nFOTOVOLTAICA"
+      ],
+      [
+       "casa",
+       "ENERGIA\nPER LA CASA"
+      ]
+     ]
+    },
+    {
+     "tipo": "chiusura",
+     "t0": 39.2,
+     "t1": 43.62,
+     "logo": "../../brand/enersun/logo/logo-bianco.png",
+     "bottone": "Scopri di più",
+     "sotto": "Consulenza gratuita",
+     "accento": [
+      234,
+      91,
+      40
+     ],
+     "font": "../../kit/font/SpaceGrotesk[wght].ttf",
+     "peso": 700
+    }
+   ]
+  }
+ },
+ "audio": {
+  "mix": "../../materiali/sergio/finali/V4.mp4",
+  "sostituisci": []
+ }
+}

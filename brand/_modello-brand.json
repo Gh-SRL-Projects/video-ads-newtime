@@ -1,0 +1,16 @@
+{
+  "_nota": "Copia questo file in brand.json e compila. È l'unico posto dove vive l'identità del brand.",
+  "nome": "{BRAND}",
+  "sito": "{SITO}",
+  "cta_principale": "{CTA}",
+  "cta_alternative": [],
+  "tono_di_voce": "es. concreto, rassicurante, tecnico ma comprensibile",
+  "colori": { "primario": "#000000", "secondario": "#FFFFFF", "accento": "#000000" },
+  "font": { "titoli": "", "testo": "" },
+  "logo": { "positivo": "brand/<brand>/logo/logo.png", "negativo": "brand/<brand>/logo/logo-bianco.png" },
+  "voce": { "provider": "elevenlabs", "voice_id": "", "modello": "", "note": "voce da scegliere con l'utente" },
+  "musica": { "mood": "es. moderna, calda, ottimista", "licenza": "generata o con licenza documentata" },
+  "mercati": ["IT"],
+  "parole_vietate": [],
+  "disclaimer_obbligatori": []
+}

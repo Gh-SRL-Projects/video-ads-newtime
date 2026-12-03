@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Flusso energia · Sole → Pavimento → Casa</title>
+<style>
+  /* Poppins (SIL OFL 1.1, kit/font/OFL.txt) */
+  @font-face { font-family: 'Poppins'; src: url('../../../kit/font/Poppins-ExtraBold.ttf'); font-weight: 800; font-display: block; }
+  @font-face { font-family: 'Poppins'; src: url('../../../kit/font/Poppins-SemiBold.ttf'); font-weight: 600; font-display: block; }
+</style>
+<script src="../../../../generatore-video-ads/strumenti/motion/componenti.js"></script>
+</head>
+<body>
+<script>
+/* Sovrapposizione per «e la portano in casa tua» (montaggio 32,84–35,86 s, durata 3,02 s).
+   Parole (tempi sul montaggio → tempi nella scena): «portano» 33,14 → 0,30 · «casa» 34,62 → 1,78.
+   Il contenuto sta tra y 285 e 1635 (fascia del 4:5) perché il 4:5 è il ritaglio centrale del 9:16. */
+const M = Motion;
+// icona «pavimento»: piastrelle in prospettiva (stesso tratto delle icone del kit, viewBox 24×24)
+M.ICONE.pavimento = '<path d="M3.5 19.5L7 7.5h10l3.5 12z"/><path d="M5.3 13.5h13.4M10.3 7.5l-1.2 12M13.7 7.5l1.2 12"/>';
+M.tema({ primario: '#EA5B28', suPrimario: '#FFFFFF', accento: '#C2410C', testo: '#162038', tenue: '#4A5568',
+         fontTitoli: 'Poppins', fontTesto: 'Poppins' });
+const S = M.scena({ w: 1080, h: 1920, durata: 3.02, sovrapposizione: true, prova: 'prova-flusso.jpg' });
+M.flusso({
+  nodi: [{ etichetta: 'Sole', icona: 'sole' }, { etichetta: 'Pavimento', icona: 'pavimento' }, { etichetta: 'Casa', icona: 'casa' }],
+  disposizione: 'colonna', tempi: [0.0, 0.25, 1.55], impulsi: { numero: 2, periodo: 0.8 },
+  inizio: 0, fine: 2.5, y: 760, larghezza: 760, altezza: 860, pannello: false, dimensioneTesto: 68, dimensioneIcona: 124,
+  coloreArchi: 'var(--colore-primario)',
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1322 @@
+{
+ "uscita": "video/2026-11-pavimento-rap-luce",
+ "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+ "tagli": [
+  {
+   "src": "../../materiali/stock-pavimento/STK2_sole-nuvole_3417207_916.mp4",
+   "in": 0.5,
+   "zoom": 0.08,
+   "grade": "eq=contrast=1.10:saturation=1.20",
+   "dur": 2.282
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Melandri_9x16.mp4",
+   "in": 9.0,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "circleopen",
+    "dur": 0.25
+   },
+   "dur": 0.61
+  },
+  {
+   "src": "../../materiali/pavimento/GIA_Forli_9x16.mp4",
+   "in": 28.0,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "wipeleft",
+    "dur": 0.2
+   },
+   "dur": 0.62
+  },
+  {
+   "src": "../../materiali/stock-pavimento/STK2_margherite_50687.mp4",
+   "in": 1.0,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "radial",
+    "dur": 0.25
+   },
+   "dur": 0.93
+  },
+  {
+   "src": "../../materiali/stock-pavimento/STK2_sassi_5063.mp4",
+   "in": 5.0,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "slideup",
+    "dur": 0.2
+   },
+   "dur": 0.88
+  },
+  {
+   "src": "../../materiali/stock-pavimento/STK2_bocce_477034.mp4",
+   "in": 0.3,
+   "punch": 1.18,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "pixelize",
+    "dur": 0.3
+   },
+   "dur": 1.17
+  },
+  {
+   "src": "../../materiali/stock-pavimento/STK2_panni_476841.mp4",
+   "in": 2.0,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "diagtl",
+    "dur": 0.3
+   },
+   "dur": 1.62
+  },
+  {
+   "src": "../../materiali/stock-pavimento/STK2_tramonto_4857.mp4",
+   "in": 1.0,
+   "speed": 4.0,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "dissolve",
+    "dur": 0.4
+   },
+   "dur": 2.3
+  },
+  {
+   "src": "../../materiali/stock-pavimento/STK2_raggi-polvere_5958.mp4",
+   "in": 1.0,
+   "zoom": 0.05,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "circlecrop",
+    "dur": 0.4
+   },
+   "dur": 2.3
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Melandri_9x16.mp4",
+   "in": 18.0,
+   "zoom": 0.04,
+   "grade": "eq=contrast=1.08:saturation=0.70:brightness=-0.02,colorbalance=rs=-0.04:bs=0.07:rm=-0.02:bm=0.04",
+   "transizione": {
+    "tipo": "rectcrop",
+    "dur": 0.35
+   },
+   "dur": 2.19
+  },
+  {
+   "src": "../../materiali/pavimento/REN_piastrella_esploso.mp4",
+   "in": 3.0,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "transizione": {
+    "tipo": "fadewhite",
+    "dur": 0.3
+   },
+   "dur": 2.85
+  },
+  {
+   "src": "../../materiali/pavimento/GIA_Luccarini_9x16.mp4",
+   "in": 2.0,
+   "zoom": 0.05,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "transizione": {
+    "tipo": "squeezeh",
+    "dur": 0.3
+   },
+   "dur": 2.83
+  },
+  {
+   "src": "../../materiali/pavimento/GRA_dettaglio4.mp4",
+   "in": 0.0,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "scossa": 0.5,
+   "transizione": {
+    "tipo": "hlslice",
+    "dur": 0.3
+   },
+   "dur": 2.01
+  },
+  {
+   "src": "../../materiali/pavimento/RES_dettaglio.mp4",
+   "in": 0.0,
+   "scossa": 0.7,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "transizione": {
+    "tipo": "zoomin",
+    "dur": 0.25
+   },
+   "dur": 2.29
+  },
+  {
+   "src": "../../materiali/pavimento/CAL_2.mp4",
+   "in": 0.3,
+   "telefono": 3,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "transizione": {
+    "tipo": "slideleft",
+    "dur": 0.3
+   },
+   "dur": 2.5
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Melandri_9x16.mp4",
+   "in": 27.1,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "transizione": {
+    "tipo": "vertopen",
+    "dur": 0.3
+   },
+   "dur": 1.2
+  },
+  {
+   "src": "../../materiali/pavimento/GIA_Luccarini_9x16.mp4",
+   "in": 80.5,
+   "grade": "eq=contrast=1.08:saturation=1.08,colorbalance=bs=0.02",
+   "transizione": {
+    "tipo": "radial",
+    "dur": 0.3
+   },
+   "dur": 1.97
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Gallesi_9x16.mp4",
+   "in": 13.0,
+   "zoom": 0.05,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "fadewhite",
+    "dur": 0.25
+   },
+   "dur": 2.43
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Gallesi_9x16.mp4",
+   "in": 1.5,
+   "zoom": 0.04,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "circleopen",
+    "dur": 0.35
+   },
+   "dur": 3.09
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Carpani.mp4",
+   "in": 95.0,
+   "zoom": 0.04,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "pixelize",
+    "dur": 0.35
+   },
+   "dur": 3.92
+  },
+  {
+   "src": "../../materiali/pavimento/GIA_Forli_9x16.mp4",
+   "in": 30.0,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "diagbr",
+    "dur": 0.35
+   },
+   "dur": 3.04
+  },
+  {
+   "src": "../../materiali/pavimento/GIA_Luccarini_9x16.mp4",
+   "in": 20.5,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "wiperight",
+    "dur": 0.3
+   },
+   "dur": 2.49
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Corazza.mp4",
+   "in": 65.9,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "slideright",
+    "dur": 0.25
+   },
+   "dur": 0.91
+  },
+  {
+   "src": "../../materiali/pavimento/GIA_Forli_9x16.mp4",
+   "in": 21.9,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "slidedown",
+    "dur": 0.25
+   },
+   "dur": 1.88
+  },
+  {
+   "src": "../../materiali/pavimento/VIA_ZolaPredosa_drone_9x16.mp4",
+   "in": 0.3,
+   "punch": 1.2,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "circlecrop",
+    "dur": 0.25
+   },
+   "dur": 1.17
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Melandri_9x16.mp4",
+   "in": 83.5,
+   "zoom": 0.04,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "radial",
+    "dur": 0.35
+   },
+   "dur": 5.17
+  },
+  {
+   "src": "../../materiali/pavimento/TER_Gallesi_9x16.mp4",
+   "in": 20.0,
+   "zoom": 0.05,
+   "grade": "eq=contrast=1.08:saturation=1.25:brightness=0.01,colorbalance=rs=0.05:gs=0.01:bs=-0.04:rm=0.06:gm=0.02:bm=-0.05",
+   "transizione": {
+    "tipo": "fadewhite",
+    "dur": 0.3
+   },
+   "dur": 5.348
+  }
+ ],
+ "stili": {},
+ "testi": [],
+ "cartello": null,
+ "livello": {
+  "parole": [
+   [
+    "Ogni",
+    0.342,
+    0.612
+   ],
+   [
+    "giorno",
+    0.612,
+    0.832
+   ],
+   [
+    "il",
+    0.832,
+    1.022
+   ],
+   [
+    "sole",
+    1.022,
+    1.282
+   ],
+   [
+    "picchia",
+    1.282,
+    1.882
+   ],
+   [
+    "sul",
+    1.882,
+    2.322
+   ],
+   [
+    "terrazzo,",
+    2.322,
+    2.652
+   ],
+   [
+    "sul",
+    2.652,
+    2.932
+   ],
+   [
+    "cortile,",
+    2.932,
+    3.262
+   ],
+   [
+    "sul",
+    3.262,
+    3.552
+   ],
+   [
+    "giardino,",
+    3.552,
+    4.042
+   ],
+   [
+    "su",
+    4.042,
+    4.482
+   ],
+   [
+    "ogni",
+    4.482,
+    4.852
+   ],
+   [
+    "sasso.",
+    4.852,
+    5.362
+   ],
+   [
+    "Ci",
+    5.362,
+    5.572
+   ],
+   [
+    "passi,",
+    5.572,
+    5.962
+   ],
+   [
+    "ci",
+    5.962,
+    6.152
+   ],
+   [
+    "giochi,",
+    6.152,
+    6.532
+   ],
+   [
+    "ci",
+    6.532,
+    6.792
+   ],
+   [
+    "stendi",
+    6.792,
+    7.072
+   ],
+   [
+    "i",
+    7.072,
+    7.232
+   ],
+   [
+    "panni,",
+    7.232,
+    8.152
+   ],
+   [
+    "e",
+    8.152,
+    8.372
+   ],
+   [
+    "quella",
+    8.372,
+    8.632
+   ],
+   [
+    "luce",
+    8.632,
+    9.062
+   ],
+   [
+    "si",
+    9.062,
+    9.422
+   ],
+   [
+    "perde",
+    9.422,
+    9.692
+   ],
+   [
+    "da",
+    9.692,
+    10.082
+   ],
+   [
+    "anni.",
+    10.082,
+    10.452
+   ],
+   [
+    "Tutta",
+    10.452,
+    10.752
+   ],
+   [
+    "quell'energia",
+    10.752,
+    11.512
+   ],
+   [
+    "che",
+    11.512,
+    11.652
+   ],
+   [
+    "cade",
+    11.652,
+    11.952
+   ],
+   [
+    "per",
+    11.952,
+    12.452
+   ],
+   [
+    "terra:",
+    12.452,
+    12.752
+   ],
+   [
+    "la",
+    12.752,
+    12.982
+   ],
+   [
+    "guardi,",
+    12.982,
+    13.352
+   ],
+   [
+    "la",
+    13.352,
+    13.502
+   ],
+   [
+    "pesti,",
+    13.502,
+    13.962
+   ],
+   [
+    "nessuno",
+    13.962,
+    14.292
+   ],
+   [
+    "l'afferra.",
+    14.292,
+    14.942
+   ],
+   [
+    "Ora",
+    14.942,
+    15.162
+   ],
+   [
+    "ci",
+    15.162,
+    15.492
+   ],
+   [
+    "sono",
+    15.492,
+    15.712
+   ],
+   [
+    "celle",
+    15.712,
+    16.042
+   ],
+   [
+    "fotovoltaiche",
+    16.042,
+    16.782
+   ],
+   [
+    "sotto",
+    16.782,
+    17.002
+   ],
+   [
+    "il",
+    17.002,
+    17.232
+   ],
+   [
+    "vetro,",
+    17.232,
+    17.792
+   ],
+   [
+    "vetro",
+    17.792,
+    18.122
+   ],
+   [
+    "temprato,",
+    18.122,
+    18.882
+   ],
+   [
+    "spesso",
+    18.882,
+    19.162
+   ],
+   [
+    "un",
+    19.162,
+    19.612
+   ],
+   [
+    "centimetro.",
+    19.612,
+    20.622
+   ],
+   [
+    "Grandine",
+    20.622,
+    21.072
+   ],
+   [
+    "fino",
+    21.072,
+    21.292
+   ],
+   [
+    "a",
+    21.292,
+    21.462
+   ],
+   [
+    "7",
+    21.462,
+    22.052
+   ],
+   [
+    "centimetri?",
+    22.052,
+    22.632
+   ],
+   [
+    "Questo",
+    22.632,
+    22.852
+   ],
+   [
+    "pavimento",
+    22.852,
+    23.472
+   ],
+   [
+    "non",
+    23.472,
+    23.602
+   ],
+   [
+    "fa",
+    23.602,
+    23.742
+   ],
+   [
+    "un",
+    23.742,
+    23.952
+   ],
+   [
+    "passo",
+    23.952,
+    24.222
+   ],
+   [
+    "indietro.",
+    24.222,
+    24.922
+   ],
+   [
+    "Ci",
+    24.922,
+    25.112
+   ],
+   [
+    "passi",
+    25.112,
+    25.512
+   ],
+   [
+    "con",
+    25.512,
+    25.682
+   ],
+   [
+    "l'auto,",
+    25.682,
+    26.222
+   ],
+   [
+    "regge",
+    26.222,
+    26.482
+   ],
+   [
+    "da",
+    26.482,
+    26.782
+   ],
+   [
+    "veterano,",
+    26.782,
+    27.422
+   ],
+   [
+    "si",
+    27.422,
+    27.532
+   ],
+   [
+    "posa",
+    27.532,
+    27.772
+   ],
+   [
+    "come",
+    27.772,
+    27.992
+   ],
+   [
+    "un",
+    27.992,
+    28.162
+   ],
+   [
+    "pavimento:",
+    28.162,
+    28.622
+   ],
+   [
+    "sul",
+    28.622,
+    28.872
+   ],
+   [
+    "tetto",
+    28.872,
+    29.092
+   ],
+   [
+    "non",
+    29.092,
+    29.402
+   ],
+   [
+    "metti",
+    29.402,
+    29.992
+   ],
+   [
+    "mano.",
+    29.992,
+    30.592
+   ],
+   [
+    "Il",
+    30.592,
+    30.902
+   ],
+   [
+    "tuo",
+    30.902,
+    31.212
+   ],
+   [
+    "pavimento",
+    31.212,
+    32.812
+   ],
+   [
+    "prende",
+    33.022,
+    33.712
+   ],
+   [
+    "il",
+    33.712,
+    33.942
+   ],
+   [
+    "sole",
+    33.942,
+    34.262
+   ],
+   [
+    "per",
+    34.262,
+    34.952
+   ],
+   [
+    "te!",
+    34.952,
+    36.112
+   ],
+   [
+    "Pavimento",
+    36.112,
+    37.632
+   ],
+   [
+    "fotovoltaico",
+    37.652,
+    38.852
+   ],
+   [
+    "Enersun:",
+    38.852,
+    40.032
+   ],
+   [
+    "la",
+    40.032,
+    40.312
+   ],
+   [
+    "luce",
+    40.312,
+    40.552
+   ],
+   [
+    "che",
+    40.552,
+    40.832
+   ],
+   [
+    "calpesti",
+    40.832,
+    41.482
+   ],
+   [
+    "diventa",
+    41.482,
+    43.052
+   ],
+   [
+    "energia!",
+    43.072,
+    44.672
+   ],
+   [
+    "Terrazzo,",
+    45.562,
+    46.472
+   ],
+   [
+    "giardino,",
+    46.472,
+    48.072
+   ],
+   [
+    "cortile?",
+    48.352,
+    49.522
+   ],
+   [
+    "Clicca",
+    49.522,
+    50.792
+   ],
+   [
+    "su",
+    50.812,
+    51.402
+   ],
+   [
+    "«Scopri",
+    51.402,
+    51.732
+   ],
+   [
+    "di",
+    51.732,
+    52.292
+   ],
+   [
+    "più»:",
+    52.292,
+    52.712
+   ],
+   [
+    "la",
+    52.712,
+    52.892
+   ],
+   [
+    "consulenza",
+    52.892,
+    53.402
+   ],
+   [
+    "è",
+    53.402,
+    53.752
+   ],
+   [
+    "gratuita.",
+    53.752,
+    54.692
+   ],
+   [
+    "La",
+    54.692,
+    54.982
+   ],
+   [
+    "luce",
+    54.982,
+    55.202
+   ],
+   [
+    "che",
+    55.202,
+    55.522
+   ],
+   [
+    "calpesti",
+    55.522,
+    56.162
+   ],
+   [
+    "diventa",
+    56.162,
+    56.952
+   ],
+   [
+    "energia!",
+    56.952,
+    57.782
+   ],
+   [
+    "Diventa",
+    57.782,
+    58.492
+   ],
+   [
+    "energia!",
+    58.492,
+    59.3
+   ]
+  ],
+  "grafiche": [],
+  "stili": {
+   "sub": {
+    "font": "../../kit/font/ComicNeue-Bold.ttf",
+    "size": 64,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "colore_attiva": [
+     255,
+     214,
+     0,
+     255
+    ],
+    "contorno": [
+     8,
+     [
+      0,
+      0,
+      0,
+      255
+     ]
+    ],
+    "y": 0.79,
+    "y_45": 0.88,
+    "maxw": 0.82,
+    "interlinea": 1.15
+   },
+   "grafica": {
+    "font": "../../kit/font/Anton-Regular.ttf",
+    "size": 96,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "chiave": [
+     234,
+     91,
+     40,
+     255
+    ]
+   }
+  },
+  "escludi": [
+   [
+    17.752,
+    22.592
+   ],
+   [
+    36.072,
+    39.992
+   ],
+   [
+    45.522,
+    60.0
+   ]
+  ],
+  "opzioni": {
+   "sale": 30,
+   "scala0": 0.85,
+   "fade_in": 0.25,
+   "max_parole": 6,
+   "max_car": 33,
+   "elementi": [
+    {
+     "tipo": "flash",
+     "t0": 14.902,
+     "dur": 0.35
+    },
+    {
+     "tipo": "boom",
+     "t0": 14.921999999999999,
+     "t1": 16.502,
+     "testo": "KABOOM!",
+     "font": "../../kit/font/Bangers-Regular.ttf",
+     "y": 0.2,
+     "r": 280,
+     "size": 170,
+     "in_45": {
+      "y": 0.26,
+      "r": 200,
+      "size": 125
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 17.802,
+     "t1": 20.462,
+     "testo": "VETRO TEMPRATO",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 100,
+     "y": 0.2,
+     "riempimento": "argento",
+     "entrata": "vola_sx",
+     "dur_in": 0.5,
+     "in_45": {
+      "y": 0.26
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 18.201999999999998,
+     "t1": 20.462,
+     "testo": "1 CM!",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 250,
+     "y": 0.31,
+     "riempimento": "fuoco",
+     "entrata": "gira",
+     "dur_in": 0.8,
+     "stelline": true,
+     "in_45": {
+      "y": 0.36
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 20.632,
+     "t1": 22.471999999999998,
+     "testo": "GRANDINE FINO A",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 100,
+     "y": 0.2,
+     "riempimento": "argento",
+     "entrata": "vola_dx",
+     "dur_in": 0.5,
+     "in_45": {
+      "y": 0.26
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 21.322,
+     "t1": 22.471999999999998,
+     "testo": "7 CM!",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 250,
+     "y": 0.31,
+     "riempimento": "oro",
+     "entrata": "rimbalzo",
+     "dur_in": 0.9,
+     "stelline": true,
+     "in_45": {
+      "y": 0.36
+     }
+    },
+    {
+     "tipo": "flash",
+     "t0": 23.291999999999998,
+     "dur": 0.15
+    },
+    {
+     "tipo": "boom",
+     "t0": 23.291999999999998,
+     "t1": 24.491999999999997,
+     "testo": "CRASH!",
+     "font": "../../kit/font/Bangers-Regular.ttf",
+     "y": 0.17,
+     "r": 230,
+     "size": 140,
+     "in_45": {
+      "y": 0.25,
+      "r": 180,
+      "size": 110
+     }
+    },
+    {
+     "tipo": "flash",
+     "t0": 30.552,
+     "dur": 0.3
+    },
+    {
+     "tipo": "boom",
+     "t0": 30.572,
+     "t1": 32.052,
+     "testo": "BOOM!",
+     "font": "../../kit/font/Bangers-Regular.ttf",
+     "y": 0.2,
+     "r": 290,
+     "size": 180,
+     "in_45": {
+      "y": 0.26,
+      "r": 210,
+      "size": 130
+     }
+    },
+    {
+     "tipo": "fuochi",
+     "t0": 30.852,
+     "t1": 34.152,
+     "scoppi": [
+      [
+       30.852,
+       0.22,
+       0.13
+      ],
+      [
+       31.451999999999998,
+       0.78,
+       0.1
+      ],
+      [
+       32.152,
+       0.5,
+       0.08
+      ]
+     ]
+    },
+    {
+     "tipo": "wordart",
+     "t0": 36.122,
+     "t1": 39.872,
+     "testo": "PAVIMENTO\nFOTOVOLTAICO\nENERSUN",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 120,
+     "y": 0.29,
+     "riempimento": "arcobaleno",
+     "forma": "onda",
+     "entrata": "zoom",
+     "dur_in": 0.6,
+     "stelline": true,
+     "n_stelline": 12,
+     "in_45": {
+      "y": 0.33
+     }
+    },
+    {
+     "tipo": "fuochi",
+     "t0": 41.442,
+     "t1": 44.742,
+     "scoppi": [
+      [
+       41.442,
+       0.3,
+       0.14
+      ],
+      [
+       42.142,
+       0.72,
+       0.11
+      ],
+      [
+       43.132,
+       0.5,
+       0.09
+      ]
+     ]
+    },
+    {
+     "tipo": "wordart",
+     "t0": 45.522,
+     "t1": 46.382000000000005,
+     "testo": "TERRAZZO!",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 150,
+     "y": 0.25,
+     "riempimento": "oro",
+     "entrata": "vola_sx",
+     "dur_in": 0.35,
+     "in_45": {
+      "y": 0.3
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 46.432,
+     "t1": 48.262,
+     "testo": "GIARDINO!",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 150,
+     "y": 0.25,
+     "riempimento": "verde",
+     "entrata": "vola_dx",
+     "dur_in": 0.35,
+     "in_45": {
+      "y": 0.3
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 48.312,
+     "t1": 49.432,
+     "testo": "CORTILE!",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 150,
+     "y": 0.25,
+     "riempimento": "blu",
+     "entrata": "rimbalzo",
+     "dur_in": 0.6,
+     "in_45": {
+      "y": 0.3
+     }
+    },
+    {
+     "tipo": "flash",
+     "t0": 49.482,
+     "dur": 0.25
+    },
+    {
+     "tipo": "chiusura",
+     "t0": 49.482,
+     "t1": 60.0,
+     "logo": "../../brand/enersun/logo/logo-bianco.png",
+     "bottone": "Scopri di più",
+     "sotto": "Consulenza gratuita",
+     "accento": [
+      234,
+      91,
+      40
+     ],
+     "font": "../../kit/font/Poppins-Bold.ttf",
+     "slam": true,
+     "raggi": true,
+     "r": 470,
+     "colore_raggi": [
+      255,
+      214,
+      0
+     ],
+     "alpha_raggi": 0.4,
+     "cursore": 1.92,
+     "t_sotto": 3.41,
+     "size_sotto": 46
+    },
+    {
+     "tipo": "wordart",
+     "t0": 54.702,
+     "t1": 60.0,
+     "testo": "LA LUCE CHE CALPESTI\nDIVENTA ENERGIA!",
+     "font": "../../kit/font/ComicNeue-Bold.ttf",
+     "size": 110,
+     "y": 0.25,
+     "riempimento": "oro",
+     "forma": "arco",
+     "entrata": "vola_sx",
+     "dur_in": 0.7,
+     "stelline": true,
+     "n_stelline": 12,
+     "in_45": {
+      "y": 0.29
+     }
+    },
+    {
+     "tipo": "fuochi",
+     "t0": 55.052,
+     "t1": 60.0,
+     "scoppi": [
+      [
+       55.052,
+       0.2,
+       0.08
+      ],
+      [
+       55.752,
+       0.8,
+       0.07
+      ],
+      [
+       56.652,
+       0.35,
+       0.06
+      ],
+      [
+       57.742,
+       0.7,
+       0.07
+      ],
+      [
+       58.242,
+       0.25,
+       0.09
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "fx": [
+  {
+   "src": "../../materiali/vfx-gratis/pixabay/212968_large.mp4",
+   "in": 0.0,
+   "dur": 1.6,
+   "t0": 14.902,
+   "modo": "screen",
+   "opacita": 0.9,
+   "speed": 1.3,
+   "larghezza": 1500,
+   "larghezza_45": 1150,
+   "cx": 540,
+   "cy": 420,
+   "cy_45": 480
+  },
+  {
+   "src": "../../materiali/vfx-gratis/pixabay/212968_large.mp4",
+   "in": 0.0,
+   "dur": 1.6,
+   "t0": 30.552,
+   "modo": "screen",
+   "opacita": 0.9,
+   "speed": 1.3,
+   "larghezza": 1600,
+   "larghezza_45": 1200,
+   "cx": 540,
+   "cy": 420,
+   "cy_45": 480
+  },
+  {
+   "src": "../../materiali/vfx-gratis/pixabay/212968_large.mp4",
+   "in": 0.0,
+   "dur": 0.8,
+   "t0": 49.482,
+   "modo": "screen",
+   "opacita": 0.55,
+   "speed": 1.5,
+   "larghezza": 2200,
+   "cx": 540,
+   "cy": 1344,
+   "cy_45": 1091
+  }
+ ],
+ "sovrapposizioni": [],
+ "audio": {
+  "mix": "lavoro/mix.wav"
+ }
+}

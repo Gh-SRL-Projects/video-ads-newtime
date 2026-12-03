@@ -1,0 +1,734 @@
+{
+ "uscita": "video/2026-11-bvs-poco-spazio_v1",
+ "grade": "eq=contrast=1.04:saturation=1.04",
+ "tagli": [
+  {
+   "src": "lavoro/clip/c111.mp4",
+   "in": 0.75,
+   "dur": 6.29,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c112.mp4",
+   "in": 0.0,
+   "dur": 8.05,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c113.mp4",
+   "in": 1.2,
+   "dur": 9.84,
+   "telefono": 2
+  },
+  {
+   "src": "lavoro/clip/c114.mp4",
+   "in": 0.85,
+   "dur": 3.19,
+   "telefono": 2
+  },
+  {
+   "src": "../../materiali-bvs/timelapse_ciani_9x16.mp4",
+   "in": 0.0,
+   "dur": 4.3,
+   "speed": 11.5,
+   "transizione": {
+    "tipo": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "src": "lavoro/clip/c105.mp4",
+   "in": 1.0,
+   "dur": 5.0,
+   "telefono": 2
+  },
+  {
+   "src": "../../materiali-bvs/installazione_polverelli_drone_9x16.mp4",
+   "in": 43.0,
+   "dur": 1.96,
+   "transizione": {
+    "tipo": "fade",
+    "dur": 0.3
+   }
+  },
+  {
+   "src": "../../materiali-bvs/installazione_polverelli_osmo_9x16.mp4",
+   "in": 85.0,
+   "dur": 3.36,
+   "zoom": 0.05
+  },
+  {
+   "src": "../../materiali-bvs/fabbrica_budrio_9x16.mp4",
+   "in": 0.5,
+   "dur": 1.6
+  },
+  {
+   "src": "../../materiali-bvs/fabbrica_budrio_9x16.mp4",
+   "in": 22.0,
+   "dur": 2.32
+  }
+ ],
+ "stili": {
+  "grafica": {
+   "font": "../../kit/font/Poppins-Bold.ttf",
+   "size": 64,
+   "colore": [
+    255,
+    255,
+    255,
+    255
+   ],
+   "accento": [
+    51,
+    153,
+    196,
+    255
+   ],
+   "contorno": [
+    6,
+    [
+     0,
+     0,
+     0,
+     160
+    ]
+   ],
+   "ombra": 150,
+   "y": 0.2,
+   "maxw": 0.84,
+   "interlinea": 1.12,
+   "sale": 24
+  }
+ },
+ "testi": [
+  {
+   "t0": 22.24,
+   "t1": 25.44,
+   "testo": "Fino al [33%] di risparmio\nsul riscaldamento",
+   "stile": "grafica",
+   "fade": 0.4
+  },
+  {
+   "t0": 27.62,
+   "t1": 31.42,
+   "testo": "Installate in\n[una giornata]",
+   "stile": "grafica",
+   "fade": 0.4
+  }
+ ],
+ "cartello": {
+  "fondo": [
+   28,
+   36,
+   52,
+   255
+  ],
+  "logo": "../../brand/bvs/logo/logo_bvs_bianco.png",
+  "larghezza_logo": 0.6,
+  "y_logo": 0.15,
+  "font": "../../kit/font/Poppins-SemiBold.ttf",
+  "font_bold": "../../kit/font/Poppins-Bold.ttf",
+  "size_punti": 46,
+  "size_bottone": 48,
+  "accento": [
+   51,
+   153,
+   196,
+   255
+  ],
+  "testo": [
+   255,
+   255,
+   255,
+   255
+  ],
+  "bottone": "Richiedi il preventivo gratuito",
+  "freccia": false,
+  "transizione": {
+   "tipo": "fade",
+   "dur": 0.4
+  },
+  "punti": [
+   "Installazione in una giornata",
+   "Su misura, dalla nostra fabbrica",
+   "Oltre 30.000 famiglie in Italia"
+  ],
+  "dur": 3.8,
+  "video": {
+   "src": "../../materiali-bvs/installazione_polverelli_osmo_9x16.mp4",
+   "in": 88.5,
+   "sfocatura": 9,
+   "scurisci": 0.1,
+   "velo": 0.72
+  }
+ },
+ "livello": {
+  "parole": [
+   [
+    "Sabato",
+    0.66,
+    1.04
+   ],
+   [
+    "vengono",
+    1.04,
+    1.38
+   ],
+   [
+    "le",
+    1.38,
+    1.56
+   ],
+   [
+    "ragazze.",
+    1.56,
+    2.4
+   ],
+   [
+    "Sabato",
+    2.4,
+    2.76
+   ],
+   [
+    "c'è",
+    2.76,
+    2.92
+   ],
+   [
+    "il",
+    2.92,
+    3.28
+   ],
+   [
+    "derby.",
+    3.28,
+    3.94
+   ],
+   [
+    "E",
+    3.94,
+    4.08
+   ],
+   [
+    "il",
+    4.08,
+    4.42
+   ],
+   [
+    "portico",
+    4.42,
+    4.98
+   ],
+   [
+    "lo",
+    4.98,
+    5.16
+   ],
+   [
+    "usiamo",
+    5.16,
+    5.5
+   ],
+   [
+    "per",
+    5.5,
+    5.74
+   ],
+   [
+    "stendere.",
+    5.74,
+    6.72
+   ],
+   [
+    "Chiudiamolo",
+    6.72,
+    7.26
+   ],
+   [
+    "con",
+    7.26,
+    7.38
+   ],
+   [
+    "le",
+    7.38,
+    7.54
+   ],
+   [
+    "vetrate.",
+    7.54,
+    7.99
+   ],
+   [
+    "Così",
+    9.02,
+    9.4
+   ],
+   [
+    "abbiamo",
+    9.4,
+    9.6
+   ],
+   [
+    "i",
+    9.6,
+    9.78
+   ],
+   [
+    "muratori",
+    9.78,
+    10.2
+   ],
+   [
+    "in",
+    10.2,
+    10.48
+   ],
+   [
+    "casa",
+    10.48,
+    10.7
+   ],
+   [
+    "per",
+    10.7,
+    11.12
+   ],
+   [
+    "mesi.",
+    11.12,
+    11.74
+   ],
+   [
+    "Si",
+    11.74,
+    12.0
+   ],
+   [
+    "montano",
+    12.0,
+    12.28
+   ],
+   [
+    "in",
+    12.28,
+    12.44
+   ],
+   [
+    "una",
+    12.44,
+    12.66
+   ],
+   [
+    "giornata.",
+    12.66,
+    13.7
+   ],
+   [
+    "Senza",
+    13.7,
+    13.96
+   ],
+   [
+    "opere",
+    13.96,
+    14.32
+   ],
+   [
+    "murarie.",
+    14.32,
+    14.78
+   ],
+   [
+    "E",
+    14.78,
+    14.9
+   ],
+   [
+    "i",
+    14.9,
+    15.16
+   ],
+   [
+    "permessi?",
+    15.16,
+    15.88
+   ],
+   [
+    "Nei",
+    15.88,
+    16.18
+   ],
+   [
+    "casi",
+    16.18,
+    16.44
+   ],
+   [
+    "previsti",
+    16.44,
+    17.04
+   ],
+   [
+    "non",
+    17.04,
+    17.44
+   ],
+   [
+    "servono.",
+    17.44,
+    17.88
+   ],
+   [
+    "D'inverno",
+    17.88,
+    18.54
+   ],
+   [
+    "lì",
+    18.54,
+    18.76
+   ],
+   [
+    "fuori",
+    18.76,
+    19.14
+   ],
+   [
+    "si",
+    19.14,
+    19.3
+   ],
+   [
+    "gela.",
+    19.3,
+    19.8
+   ],
+   [
+    "È",
+    19.8,
+    20.0
+   ],
+   [
+    "protetto",
+    20.0,
+    20.32
+   ],
+   [
+    "da",
+    20.32,
+    20.5
+   ],
+   [
+    "pioggia,",
+    20.5,
+    21.38
+   ],
+   [
+    "vento",
+    21.38,
+    21.66
+   ],
+   [
+    "e",
+    21.66,
+    21.88
+   ],
+   [
+    "freddo.",
+    21.88,
+    22.7
+   ],
+   [
+    "E",
+    22.7,
+    22.84
+   ],
+   [
+    "si",
+    22.84,
+    23.02
+   ],
+   [
+    "risparmia",
+    23.02,
+    23.46
+   ],
+   [
+    "sul",
+    23.46,
+    23.66
+   ],
+   [
+    "riscaldamento.",
+    23.66,
+    24.11
+   ],
+   [
+    "E",
+    25.58,
+    25.78
+   ],
+   [
+    "va",
+    25.78,
+    26.12
+   ],
+   [
+    "bene.",
+    26.12,
+    26.88
+   ],
+   [
+    "Chiamiamoli.",
+    26.88,
+    27.33
+   ],
+   [
+    "Allora,",
+    32.36,
+    32.76
+   ],
+   [
+    "la",
+    32.76,
+    33.0
+   ],
+   [
+    "partita...",
+    33.0,
+    33.64
+   ],
+   [
+    "Amore,",
+    33.64,
+    33.92
+   ],
+   [
+    "qui",
+    33.92,
+    34.1
+   ],
+   [
+    "siamo",
+    34.1,
+    34.24
+   ],
+   [
+    "al",
+    34.24,
+    34.74
+   ],
+   [
+    "completo.",
+    34.74,
+    35.19
+   ],
+   [
+    "Belle",
+    36.92,
+    37.16
+   ],
+   [
+    "Vetrate",
+    37.16,
+    37.66
+   ],
+   [
+    "Scorrevoli.",
+    37.66,
+    38.54
+   ],
+   [
+    "Oltre",
+    38.54,
+    39.08
+   ],
+   [
+    "30.000",
+    39.08,
+    39.54
+   ],
+   [
+    "famiglie",
+    39.54,
+    39.9
+   ],
+   [
+    "in",
+    39.9,
+    40.24
+   ],
+   [
+    "Italia,",
+    40.24,
+    40.5
+   ],
+   [
+    "le",
+    40.5,
+    40.7
+   ],
+   [
+    "hanno",
+    40.7,
+    40.92
+   ],
+   [
+    "già",
+    40.92,
+    41.16
+   ],
+   [
+    "scelte.",
+    41.16,
+    41.9
+   ],
+   [
+    "Le",
+    41.9,
+    42.14
+   ],
+   [
+    "produciamo",
+    42.14,
+    42.62
+   ],
+   [
+    "nella",
+    42.62,
+    42.94
+   ],
+   [
+    "nostra",
+    42.94,
+    43.22
+   ],
+   [
+    "fabbrica,",
+    43.22,
+    43.84
+   ],
+   [
+    "su",
+    43.84,
+    44.04
+   ],
+   [
+    "misura",
+    44.04,
+    44.46
+   ],
+   [
+    "per",
+    44.46,
+    44.58
+   ],
+   [
+    "il",
+    44.58,
+    44.72
+   ],
+   [
+    "tuo",
+    44.72,
+    44.94
+   ],
+   [
+    "spazio.",
+    44.94,
+    45.82
+   ],
+   [
+    "Richiedi",
+    45.82,
+    46.2
+   ],
+   [
+    "il",
+    46.2,
+    46.48
+   ],
+   [
+    "preventivo",
+    46.48,
+    46.98
+   ],
+   [
+    "gratuito.",
+    46.98,
+    47.43
+   ]
+  ],
+  "grafiche": [],
+  "stili": {
+   "sub": {
+    "font": "../../kit/font/Poppins-SemiBold.ttf",
+    "size": 48,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "colore_attiva": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "contorno": [
+     5,
+     [
+      0,
+      0,
+      0,
+      170
+     ]
+    ],
+    "y": 0.64,
+    "y_45": 0.79,
+    "maxw": 0.8,
+    "interlinea": 1.15
+   },
+   "grafica": {
+    "font": "../../kit/font/Poppins-Bold.ttf",
+    "size": 80,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "chiave": [
+     51,
+     153,
+     196,
+     255
+    ],
+    "contorno": [
+     7,
+     [
+      0,
+      0,
+      0,
+      150
+     ]
+    ],
+    "y": 0.22
+   }
+  },
+  "escludi": [],
+  "opzioni": {
+   "sale": 18,
+   "scala0": 0.97,
+   "fade_in": 0.2,
+   "max_parole": 6,
+   "max_car": 34,
+   "min_parole": 1
+  }
+ },
+ "audio": {
+  "mix": "lavoro/mix.wav"
+ }
+}

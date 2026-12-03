@@ -1,0 +1,30 @@
+# Media pesanti e output: stanno nella cartella_media (PREFERENZE.md), qui solo collegamenti
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+ads/*/video
+ads/*/lavoro
+ads/*/voce
+ads/*/motion/*.mov
+ads/*/motion/*.jpg
+
+# Materiali del cliente e personaggi
+materiali
+cast
+materiali-bvs
+cast-bvs
+
+# Collegamenti agli asset su Drive (li crea kit/collega_asset.py)
+brand/*/logo
+brand/*/foto-prodotto
+
+# Dati e segreti: mai nel progetto
+.env
+.env.*
+words.json
+
+# Sistema
+.DS_Store
+__pycache__/

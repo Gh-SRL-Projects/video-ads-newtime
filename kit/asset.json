@@ -1,0 +1,25 @@
+{
+  "_nota": "Collegamenti fra il progetto e la cartella asset (cartella_asset in PREFERENZE.md). Chiave = percorso nel progetto, valore = percorso dentro la cartella asset. Per un funnel nuovo si aggiungono le sue righe qui e in 'funnel'.",
+  "collegamenti": {
+    "materiali/vfx-gratis": "comuni/vfx",
+    "materiali/sfx-extra": "comuni/effetti-sonori",
+    "materiali/musica/mixkit": "comuni/musica/mixkit",
+    "brand/enersun/logo": "brand/enersun/logo",
+    "brand/enersun/foto-prodotto": "brand/enersun/foto-prodotto",
+    "brand/bvs/logo": "brand/bvs/logo",
+    "materiali/coppo": "prodotti/enersun-coppo/riprese-cliente",
+    "materiali/sergio": "prodotti/enersun-coppo/sergio",
+    "cast/sergio": "prodotti/enersun-coppo/personaggi/sergio",
+    "cast/protagonista": "prodotti/enersun-coppo/personaggi/protagonista",
+    "materiali/pavimento": "prodotti/enersun-pavimento/riprese-cliente",
+    "materiali/stock-pavimento": "prodotti/enersun-pavimento/repertorio",
+    "materiali/musica/canzoni-pavimento": "prodotti/enersun-pavimento/canzoni",
+    "materiali-bvs": "prodotti/bvs-vetrate/riprese-cliente",
+    "cast-bvs": "prodotti/bvs-vetrate/personaggi"
+  },
+  "funnel": {
+    "-bvs-": "bvs-vetrate",
+    "coppo": "enersun-coppo",
+    "pavimento": "enersun-pavimento"
+  }
+}

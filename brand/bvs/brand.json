@@ -1,0 +1,18 @@
+{
+  "_nota": "Secondo brand del progetto (cliente New Time S.p.A.). Identità ricavata dal brief del cliente (26/11/2026) e dal logo del sito. Da confermare col cliente: logo bianco/vettoriale, URL della landing, formati e durata.",
+  "nome": "Belle Vetrate Scorrevoli",
+  "sigla": "BVS",
+  "azienda": "New Time S.p.A.",
+  "sito": "DA CONFERMARE (URL della landing del preventivo)",
+  "cta_principale": "Richiedi il preventivo gratuito",
+  "cta_alternative": ["Consulenza, render e preventivo gratuiti e senza impegno"],
+  "tono_di_voce": "diretto, concreto, colloquiale, persuasivo; problemi reali e benefici tangibili, non elenchi tecnici",
+  "colori": { "primario": "#1C2434", "secondario": "#FFFFFF", "accento": "#3399C4", "_fonte": "campionati dal logo del sito (blu notte del lettering, azzurro delle due L)" },
+  "font": { "titoli": "sans serif (come il solare)", "testo": "sans serif" },
+  "logo": { "positivo": "brand/bvs/logo/logo_bvs_sito.png", "negativo": "da ricavare dal PNG (lettering in bianco), finché il cliente non manda il vettoriale" },
+  "voce": { "provider": "elevenlabs", "modello": "eleven_v4", "voice_id": "", "note": "voce narrante italiana da scegliere con l'utente; mai accelerare né tagliare le pause: se è lunga si accorcia il testo" },
+  "musica": { "mood": "calda, cinematografica, discreta sotto i dialoghi", "licenza": "generata o con licenza documentata" },
+  "mercati": ["IT"],
+  "parole_vietate": ["isolato", "isolamento", "isolante", "stanza in più", "il 33%"],
+  "disclaimer_obbligatori": ["«fino al 33%» quando si cita il risparmio sul riscaldamento", "«nei casi previsti» accanto a «senza permessi»"]
+}

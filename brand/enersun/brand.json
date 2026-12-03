@@ -1,0 +1,17 @@
+{
+  "_nota": "Brand dei funnel enersun-coppo e enersun-pavimento (cliente New Time S.p.A.). Da completare con il cliente: sito, colori ufficiali, font.",
+  "nome": "Enersun",
+  "pronuncia": "Enersan: nei testi per voci e canzoni si scrive «Enersan», a schermo «Enersun»",
+  "sito": "DA CONFERMARE",
+  "cta_principale": "Scopri di più",
+  "cta_alternative": ["Consulenza gratuita (da confermare col cliente)"],
+  "tono_di_voce": "concreto, diretto, rassicurante; si arriva subito al punto",
+  "colori": { "_nota": "usati finora nelle ads: blu notte e arancione; da confermare col cliente" },
+  "font": { "titoli": "sans serif", "testo": "sans serif" },
+  "logo": { "positivo": "brand/enersun/logo/logo-colori.png", "negativo": "brand/enersun/logo/logo-bianco.png", "_fonte": "estratto dal finale della ad «Lancio Coppo» del cliente" },
+  "voce": { "provider": "elevenlabs", "voice_id": "phmCOLF8U7RfPITZbJUs", "nome": "Stefano - Accento Emiliano", "note": "voce di Sergio, il presentatore del coppo" },
+  "musica": { "licenza": "generata o con licenza documentata (vedi PREFERENZE.md)" },
+  "mercati": ["IT"],
+  "parole_vietate": ["green", "eco", "sostenibile", "a impatto zero", "energia gratis"],
+  "disclaimer_obbligatori": []
+}
