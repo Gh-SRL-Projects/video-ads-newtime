@@ -15,7 +15,7 @@ Le impostazioni stanno nel file **`.env`** nella cartella principale del progett
 |---|---|
 | `ASSET_DRIVE_ID`, `ASSET_DRIVE_URL` | la cartella **asset** su Google Drive: tutto il materiale pesante (riprese, personaggi, musica, effetti, clip e video delle ads) |
 | `CARTELLA_ASSET` | dove si trova la cartella asset su questo computer (Google Drive per desktop). di solito **resta vuoto**: la cartella si trova da sola dal suo ID su Drive. Si compila solo se non si trova, chiedendo all'utente |
-| `REPO_DRIVE` | vecchia copia del progetto su Google Drive, non più aggiornata (sezione 6) |
+| `REPO_DRIVE` | vuoto: la copia del progetto su Drive non si usa più (sezione 6) |
 | `ACCOUNT_GOOGLE_DRIVE`, `ACCOUNT_HIGGSFIELD`, `ACCOUNT_ELEVENLABS` | gli account da usare per ogni servizio |
 | `DESTINAZIONE_VIDEO` | dove consegnare i video finiti (cartella o link Drive) |
 
@@ -78,7 +78,7 @@ asset/
 
 **Pull:** a inizio sessione l'hook di avvio fa da solo `git pull --ff-only` da GitHub. Se il pull non riesce (modifiche locali non salvate o storie divergenti), Claude lo dice all'utente e risolve prima di lavorare.
 
-**Istruzioni e codice stanno solo su GitHub** (regola dell'utente, 03/12/2026): **niente copia del progetto su Drive.** Su Drive restano solo la cartella asset (sezione 3) e i video consegnati in `Output/`. La vecchia copia `Repo New Time (per cliente)/progetto/` resta su Drive com'è, ma non si aggiorna più. `kit/sincronizza_repo.py` si usa solo se l'utente lo chiede.
+**Istruzioni e codice stanno solo su GitHub** (regola dell'utente, 03/12/2026): **niente copia del progetto su Drive.** Su Drive restano solo la cartella asset (sezione 3) e i video consegnati in `Output/`. La vecchia copia `Repo New Time (per cliente)/progetto/` resta su Drive ma è **superata: non si legge, non si usa come fonte e non si aggiorna**; l'unica versione valida è quella su GitHub. `kit/sincronizza_repo.py` non si usa.
 
 ## 7. Librerie gratuite (royalty free)
 
