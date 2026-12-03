@@ -45,4 +45,3 @@ description: Monta un'ad del progetto video ads New Time in 9:16 e 4:5. Prepara 
    - punti da sentire a orecchio (parole che Whisper sente diverse).
 2. Chiedi dove consegnare, se non è scritto. Il cliente finale non deve vedere due versioni dello stesso script.
 3. Aggiorna `memoria.md` (registro) e la tabella «Ads fatte» del README del prodotto.
-4. Aggiorna la copia del progetto su Drive senza chiedere (`PREFERENZE.md`, sezione 6): `python3 kit/sincronizza_repo.py --esegui`, poi di' all'utente in una riga quanti file sono stati aggiornati.

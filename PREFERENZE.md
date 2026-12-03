@@ -15,7 +15,7 @@ Le impostazioni stanno nel file **`.env`** nella cartella principale del progett
 |---|---|
 | `ASSET_DRIVE_ID`, `ASSET_DRIVE_URL` | la cartella **asset** su Google Drive: tutto il materiale pesante (riprese, personaggi, musica, effetti, clip e video delle ads) |
 | `CARTELLA_ASSET` | dove si trova la cartella asset su questo computer (Google Drive per desktop). di solito **resta vuoto**: la cartella si trova da sola dal suo ID su Drive. Si compila solo se non si trova, chiedendo all'utente |
-| `REPO_DRIVE` | copia del progetto su Google Drive, se si tiene (percorso su questo computer). Vuoto = nessuna copia |
+| `REPO_DRIVE` | vecchia copia del progetto su Google Drive, non più aggiornata (sezione 6) |
 | `ACCOUNT_GOOGLE_DRIVE`, `ACCOUNT_HIGGSFIELD`, `ACCOUNT_ELEVENLABS` | gli account da usare per ogni servizio |
 | `DESTINAZIONE_VIDEO` | dove consegnare i video finiti (cartella o link Drive) |
 
@@ -74,19 +74,11 @@ asset/
 - **I fotogrammi restano obbligatori prima delle clip.** Si generano (circa 1,5-2 crediti l'uno), Claude li controlla per gli errori visivi (`istruzioni/metodo/flusso-di-lavoro.md`, sezione 3) e li mostra all'utente **insieme** alla richiesta di ok per le clip, con costo del lotto e saldo. Nessuna clip parte da un fotogramma con errori.
 - Dopo ogni lotto si annotano in `memoria.md` cosa è stato generato e quanti crediti ha usato.
 
-## 6. Pull da GitHub e copia del progetto su Drive (automatici)
+## 6. GitHub (niente copia su Drive)
 
 **Pull:** a inizio sessione l'hook di avvio fa da solo `git pull --ff-only` da GitHub. Se il pull non riesce (modifiche locali non salvate o storie divergenti), Claude lo dice all'utente e risolve prima di lavorare.
 
-**Copia su Drive:** si aggiorna **automaticamente, senza chiedere**:
-- a inizio sessione, subito dopo il pull;
-- dopo la generazione di video o clip (a fine `/monta` o `/fotogrammi`);
-- quando l'utente aggiunge asset: materiali, personaggi, musica, loghi;
-- quando cambiano istruzioni, regole, dati di prodotto o funnel.
-
-Comando: `python3 kit/sincronizza_repo.py --esegui`. Poi si dice all'utente in una riga quanti file sono stati aggiornati. Se `REPO_DRIVE` nel `.env` è vuoto o non esiste su questo computer, si chiede dove si trova la copia (o se non c'è).
-
-Lo script copia solo testi, istruzioni e codice, e solo se più nuovi di quelli su Drive. Non cancella niente. Gli asset nuovi vanno nella cartella asset (sezione 3), che è già su Drive: non serve sincronizzarli. Se sono nuovi materiali di un funnel, si annotano nel README del funnel, così la sincronizzazione porta anche l'inventario. Per vedere prima cosa cambierebbe: `python3 kit/sincronizza_repo.py` (prova a vuoto).
+**Istruzioni e codice stanno solo su GitHub** (regola dell'utente, 03/12/2026): **niente copia del progetto su Drive.** Su Drive restano solo la cartella asset (sezione 3) e i video consegnati in `Output/`. La vecchia copia `Repo New Time (per cliente)/progetto/` resta su Drive com'è, ma non si aggiorna più. `kit/sincronizza_repo.py` si usa solo se l'utente lo chiede.
 
 ## 7. Librerie gratuite (royalty free)
 

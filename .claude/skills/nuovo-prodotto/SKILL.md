@@ -33,5 +33,4 @@ Se il connettore Google Drive non è collegato, chiedi l'account e di collegarlo
 ## 3. Verifica
 1. Mostra all'utente i README (brand e prodotto) e il `dati-prodotto.md`, e aspetta la conferma.
 2. Annota in `memoria.md` la creazione del prodotto e i punti aperti col cliente.
-3. Aggiorna la copia del progetto su Drive senza chiedere (`PREFERENZE.md`, sezione 6: `python3 kit/sincronizza_repo.py --esegui`).
-4. Proponi `/nuova-ad` per la prima ad.
+3. Proponi `/nuova-ad` per la prima ad.
