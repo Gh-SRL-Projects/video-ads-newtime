@@ -1,4 +1,4 @@
-# Media pesanti e output: stanno nella cartella_media (PREFERENZE.md), qui solo collegamenti
+# Media pesanti e output: stanno nella cartella asset su Drive (.env), qui solo collegamenti
 *.mp4
 *.mov
 *.mp3
@@ -20,8 +20,7 @@ cast-bvs
 brand/*/logo
 brand/*/foto-prodotto
 
-# Dati e segreti: mai nel progetto
-.env
+# Segreti: mai nel progetto. Il file .env invece È nella repository (impostazioni senza segreti).
 .env.*
 words.json
 

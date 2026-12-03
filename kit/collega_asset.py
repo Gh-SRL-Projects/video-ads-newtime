@@ -1,23 +1,21 @@
-"""Collega il progetto alla cartella asset (campo cartella_asset di PREFERENZE.md).
+"""Collega il progetto alla cartella asset (CARTELLA_ASSET / ASSET_DRIVE_ID nel .env, vedi kit/config.py).
 Crea nel progetto i collegamenti elencati in kit/asset.json e, per ogni ad, quelli verso
 <asset>/prodotti/<prodotto>/ads/<ad>/ (cartelle lavoro/ e video/, più eventuali file sparsi: voce/, motion/, mix_labiale.wav).
 Così il progetto resta leggero e gli script usano sempre gli stessi percorsi (materiali/…, cast/…, ads/<ad>/lavoro…).
 Uso: python3 kit/collega_asset.py              crea i collegamenti mancanti
      python3 kit/collega_asset.py --verifica   controlla soltanto e riferisce"""
-import json, os, re, sys
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from config import cartella_asset, leggi
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(R, "kit", "asset.json")))
 verifica = "--verifica" in sys.argv
 
-def cartella_asset():
-    m = re.search(r"^- cartella_asset:[ \t]*(.*)$", open(os.path.join(R, "PREFERENZE.md")).read(), re.M)
-    return os.path.expanduser(m.group(1).strip()) if m else ""
-
 A = cartella_asset()
 if not A:
-    sys.exit("ASSET: cartella_asset non impostata in PREFERENZE.md. Chiedere all'utente dove si trova la cartella asset su Drive.")
-if not os.path.isdir(A):
-    sys.exit(f"ASSET: la cartella asset non esiste su questo computer ({A}). Chiedere all'utente dove si trova.")
+    sys.exit("ASSET: cartella asset non trovata su questo computer (non impostata o non esiste). "
+             f"Su Drive è {leggi().get('ASSET_DRIVE_URL') or '(link non impostato)'}. Chiedere all'utente se Google Drive per desktop "
+             "è installato e la cartella è sincronizzata, o dove si trova; poi: python3 kit/config.py CARTELLA_ASSET \"<percorso>\".")
 
 def funnel_di(ad):
     return next((f for k, f in CFG["funnel"].items() if k in ad), None)

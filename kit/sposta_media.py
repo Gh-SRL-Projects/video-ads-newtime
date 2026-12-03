@@ -1,17 +1,18 @@
 """Sposta nella cartella asset i media finiti per errore dentro il progetto e lascia un collegamento al loro posto.
 - ads/<ad>/video/ e ads/<ad>/lavoro/ se sono cartelle vere: vanno in <asset>/prodotti/<prodotto>/ads/<ad>/;
 - altri file media dentro un'ad (voce/, motion/*.mov, mix_labiale.wav…): stesso posto, stesso percorso relativo.
-Cartella asset e funnel: PREFERENZE.md (cartella_asset) e kit/asset.json (funnel).
+Cartella asset e funnel: .env (kit/config.py) e kit/asset.json (funnel).
 Uso: python3 kit/sposta_media.py            (prova a vuoto)
      python3 kit/sposta_media.py --esegui"""
 import json, os, re, sys, shutil
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FUNNEL = json.load(open(os.path.join(R, "kit", "asset.json")))["funnel"]
 MEDIA = (".mp4", ".mov", ".wav", ".mp3", ".m4a", ".webm", ".png", ".jpg", ".jpeg")
-m = re.search(r"^- cartella_asset:[ \t]*(.*)$", open(os.path.join(R, "PREFERENZE.md")).read(), re.M)
-A = os.path.expanduser(m.group(1).strip()) if m else ""
-if not A or not os.path.isdir(A):
-    sys.exit("cartella_asset non impostata o inesistente in PREFERENZE.md: chiedi all'utente dove si trova la cartella asset.")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from config import cartella_asset
+A = cartella_asset()
+if not A:
+    sys.exit("Cartella asset non trovata su questo computer: chiedi all'utente dove si trova e scrivila con python3 kit/config.py CARTELLA_ASSET \"<percorso>\".")
 esegui = "--esegui" in sys.argv
 azioni = []
 for ad in sorted(os.listdir(os.path.join(R, "ads"))):

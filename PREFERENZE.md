@@ -3,23 +3,25 @@
 Impostazioni di chi usa il progetto. Claude le legge a ogni sessione, insieme a `CLAUDE.md`.
 **Qui non vanno mai chiavi API, password, token o dati di accesso:** gli account si collegano come connettori di Claude, non si scrivono nei file.
 
-## 1. Impostazioni da compilare
+## 1. Impostazioni: il file `.env`
 
-Lasciare vuoto quello che non si sa ancora: Claude lo chiederà.
+Le impostazioni stanno nel file **`.env`** nella cartella principale del progetto. È incluso nella repository GitHub, quindi arriva a tutti con il pull.
+- **L'utente non lo tocca.** Lo compila e lo aggiorna solo Claude.
+- **Se manca un valore che serve, Claude lo chiede all'utente in chat** e lo scrive con `python3 kit/config.py CHIAVE "valore"`. `python3 kit/config.py` mostra i valori e quelli vuoti.
+- Nel `.env` **non vanno mai chiavi API, password o token**: il file è condiviso.
+- Se serve un'impostazione nuova (per esempio una cartella di consegna o un ID), Claude la aggiunge al `.env` con una riga di commento che spiega a cosa serve.
 
-- cartella_asset:
-- repo_drive:
-- account_google_drive:
-- account_higgsfield:
-- account_elevenlabs:
-
-`cartella_asset` è la cartella **asset** su Google Drive, sincronizzata sul computer: contiene tutto il materiale pesante (riprese, personaggi, musica, effetti, clip e video delle ads). Per esempio: `/Users/<nome>/Library/CloudStorage/GoogleDrive-<account>/Il mio Drive/Repo New Time/asset`.
-
-`repo_drive` è la copia del **progetto** su Google Drive (testi, istruzioni, codice), da tenere allineata a quella su cui si lavora. Se si lavora direttamente nella copia su Drive, si lascia vuoto.
+| Chiave | Cosa contiene |
+|---|---|
+| `ASSET_DRIVE_ID`, `ASSET_DRIVE_URL` | la cartella **asset** su Google Drive: tutto il materiale pesante (riprese, personaggi, musica, effetti, clip e video delle ads) |
+| `CARTELLA_ASSET` | dove si trova la cartella asset su questo computer (Google Drive per desktop). di solito **resta vuoto**: la cartella si trova da sola dal suo ID su Drive. Si compila solo se non si trova, chiedendo all'utente |
+| `REPO_DRIVE` | copia del progetto su Google Drive, se si tiene (percorso su questo computer). Vuoto = nessuna copia |
+| `ACCOUNT_GOOGLE_DRIVE`, `ACCOUNT_HIGGSFIELD`, `ACCOUNT_ELEVENLABS` | gli account da usare per ogni servizio |
+| `DESTINAZIONE_VIDEO` | dove consegnare i video finiti (cartella o link Drive) |
 
 ## 2. Controlli a inizio sessione (obbligatori)
 
-1. **Cartella asset.** Se `cartella_asset` è vuota, o la cartella non esiste, **prima di salvare o generare qualsiasi cosa** si chiede all'utente dove si trova la cartella asset su Drive. La risposta si scrive qui sopra. Poi si lancia `python3 kit/collega_asset.py`, che collega il progetto agli asset.
+1. **Cartella asset.** Si lancia `python3 kit/collega_asset.py --verifica`: trova da solo la cartella asset sul computer a partire da `ASSET_DRIVE_ID`. Se non la trova, **prima di salvare o generare qualsiasi cosa** si chiede all'utente se Google Drive per desktop è installato e la cartella è sincronizzata, oppure dove si trova. La risposta si scrive nel `.env` (`CARTELLA_ASSET`). Poi si lancia `python3 kit/collega_asset.py`, che collega il progetto agli asset.
 2. **Connettori.** Si controlla quali connettori sono collegati a Claude:
    - **Google Drive:** serve per leggere i materiali del cliente e consegnare i video;
    - **Higgsfield:** serve per immagini, clip con persone, musica;
@@ -28,7 +30,7 @@ Lasciare vuoto quello che non si sa ancora: Claude lo chiederà.
    - quale account usare;
    - di collegarlo come connettore di Claude;
    - dove salvare i risultati.
-   Non si va avanti con un lavoro che ha bisogno di quel servizio finché l'utente non risponde.
+   Non si va avanti con un lavoro che ha bisogno di quel servizio finché l'utente non risponde. Account e destinazione si scrivono nel `.env`.
 3. **Saldo crediti.** Prima di ogni generazione si controlla il saldo del servizio e si stima il costo.
 4. **Programmi mancanti.** Se per un lavoro manca un programma (ffmpeg, Python 3.10+, Pillow, numpy, whisper.cpp e il suo modello, Demucs, rea-video, yt-dlp, Remotion…):
    - si dice all'utente cosa manca, a cosa serve e quanto pesa più o meno;
@@ -78,13 +80,13 @@ asset/
 - quando l'utente aggiunge asset: materiali, personaggi, musica, loghi;
 - quando cambiano istruzioni, regole, dati di prodotto o funnel.
 
-In questi casi Claude chiede all'utente: **«Aggiorno anche la copia del progetto su Drive?»**. Se `repo_drive` è vuoto, chiede prima dove si trova.
+In questi casi Claude chiede all'utente: **«Aggiorno anche la copia del progetto su Drive?»**. Se `REPO_DRIVE` nel `.env` è vuoto, chiede prima dove si trova.
 
 **Come si aggiorna:**
 1. `python3 kit/sincronizza_repo.py`: prova a vuoto. Si mostra all'utente l'elenco dei file nuovi o aggiornati.
 2. Dopo l'ok: `python3 kit/sincronizza_repo.py --esegui`.
 
-Lo script copia solo testi, istruzioni e codice, e solo se più nuovi di quelli su Drive. Non cancella niente e non tocca `PREFERENZE.md`. Gli asset nuovi vanno nella cartella asset (sezione 3), che è già su Drive: non serve sincronizzarli. Se sono nuovi materiali di un funnel, si annotano nel README del funnel, così la sincronizzazione porta anche l'inventario.
+Lo script copia solo testi, istruzioni e codice, e solo se più nuovi di quelli su Drive. Non cancella niente. Gli asset nuovi vanno nella cartella asset (sezione 3), che è già su Drive: non serve sincronizzarli. Se sono nuovi materiali di un funnel, si annotano nel README del funnel, così la sincronizzazione porta anche l'inventario.
 
 ## 7. Librerie gratuite (royalty free)
 

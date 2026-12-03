@@ -8,7 +8,7 @@ description: Monta un'ad del progetto video ads New Time in 9:16 e 4:5. Prepara 
 ## 1. Preparazione
 1. Leggi il `brief.md` dell'ad (sezione «Regole solo per questo video») e il file della sua serie, poi `istruzioni/metodo/montaggio-e-audio.md` e `stili-grafici.md`, il file del tipo di video e i README di brand e prodotto (`brand/<brand>/README.md`, `prodotti/<prodotto>/README.md`): alcuni hanno regole proprie, per esempio BVS vuole i sottotitoli sempre.
 2. Controlla che ci siano `ffmpeg`, `python3` con Pillow e numpy, e `whisper-cli` con il modello `~/.cache/whisper/ggml-large-v3-turbo.bin`. Se manca qualcosa, di' all'utente cosa manca e chiedi il permesso di installarlo; con il sì installalo tu e controlla che funzioni (`PREFERENZE.md`, sezione 2, punto 4).
-3. Controlla gli asset con `python3 kit/collega_asset.py --verifica`. Se `cartella_asset` non è impostata, chiedi all'utente dove si trova la cartella asset; se mancano collegamenti, lancia `python3 kit/collega_asset.py`.
+3. Controlla gli asset con `python3 kit/collega_asset.py --verifica`. Se la cartella asset non si trova, chiedi all'utente dove si trova e scrivila nel `.env` (`python3 kit/config.py CARTELLA_ASSET "<percorso>"`); se mancano collegamenti, lancia `python3 kit/collega_asset.py`.
 
 ## 2. Audio
 1. **Voce:**

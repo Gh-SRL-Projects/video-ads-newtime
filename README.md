@@ -13,7 +13,8 @@ Il lavoro è diviso in due cartelle su Drive:
 ```
 progetto/
   CLAUDE.md               istruzioni per Claude (lette a ogni sessione)
-  PREFERENZE.md           cartella asset, copia su Drive, account, crediti, librerie gratuite
+  PREFERENZE.md           regole: impostazioni, connettori, salvataggi, crediti, librerie gratuite
+  .env                    impostazioni (cartella asset su Drive, account, destinazione): lo aggiorna Claude
   memoria.md              stato dei lavori
   azienda/                New Time: regole valide per tutti i brand e prodotti
   brand/<brand>/          identità e regole di ogni brand (enersun, bvs)
@@ -39,7 +40,7 @@ asset/
    - Demucs, solo per le canzoni;
    - Python 3.10 o più recente (`brew install python@3.12`), solo per copiare un video di riferimento con rea-video.
 2. Collegare a Claude i connettori **Google Drive**, **Higgsfield** ed **ElevenLabs** con gli account aziendali.
-3. Scaricare la cartella `progetto` sul computer e aprirla nell'app di Claude, sezione **Code**. Alla prima sessione Claude chiede dove si trova la cartella `asset` (sincronizzata con Google Drive per desktop) e quali account usare, li scrive in `PREFERENZE.md` e collega gli asset con `kit/collega_asset.py`.
+3. Scaricare il progetto da GitHub (`git clone https://github.com/Gh-SRL-Projects/video-ads-newtime.git`) e aprirlo nell'app di Claude, sezione **Code**. Installare Google Drive per desktop con l'account che vede la cartella `asset`. Alla prima sessione Claude trova la cartella asset sul computer, chiede in chat quello che manca (account, destinazione) e lo scrive nel `.env`, poi collega gli asset con `kit/collega_asset.py`. Il `.env` non va modificato a mano.
 4. Chiedere a Claude, per esempio: `/nuova-ad`, oppure «nuova ad per le vetrate BVS, storia con personaggi, tema terrazzo d'inverno».
 
 ## Flusso

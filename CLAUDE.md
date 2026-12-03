@@ -28,7 +28,8 @@ Brand e prodotti attivi:
 ## Altri file
 | Dove | Cosa c'è |
 |---|---|
-| `PREFERENZE.md` | cartella asset su Drive, copia del progetto su Drive, account e connettori, crediti, librerie gratuite |
+| `PREFERENZE.md` | regole su impostazioni, connettori, salvataggi, crediti, librerie gratuite |
+| `.env` | impostazioni (cartella asset su Drive, copia su Drive, account, destinazione). Nella repository; lo aggiorna solo Claude, chiedendo in chat i valori mancanti |
 | `kit/` | script di montaggio, sottotitoli, labiale, doppiaggio, collegamento agli asset, font |
 | `ads/AAAA-MM-<prodotto>-<nome>/` | una cartella per ogni ad: brief, script, prompt, montaggio |
 | `memoria.md` | stato dei lavori in corso |
@@ -36,7 +37,7 @@ Brand e prodotti attivi:
 | `.claude/skills/` | comandi `/nuova-ad`, `/copia-video`, `/fotogrammi`, `/monta`, `/nuovo-prodotto`; plugin `rea-video` (smontare un video di riferimento) e `remotion` |
 
 ## A inizio sessione
-1. Leggere `PREFERENZE.md` e fare i controlli della sezione 2: cartella asset e collegamenti (`python3 kit/collega_asset.py --verifica`), connettori (Google Drive, Higgsfield, ElevenLabs), saldo. **Se manca qualcosa si chiede all'utente prima di lavorare.**
+1. Leggere `PREFERENZE.md` e il `.env` (`python3 kit/config.py`) e fare i controlli della sezione 2: cartella asset e collegamenti (`python3 kit/collega_asset.py --verifica`), connettori (Google Drive, Higgsfield, ElevenLabs), saldo. **Se manca qualcosa si chiede all'utente prima di lavorare.**
 2. Leggere `memoria.md` e `azienda/README.md`.
 3. Per un lavoro su un prodotto, leggere nell'ordine:
    - `brand/<brand>/README.md`;

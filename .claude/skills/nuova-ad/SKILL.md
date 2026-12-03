@@ -8,10 +8,10 @@ description: Avvia una nuova video ad nel progetto video ads New Time. Chiede fu
 Segui i passi in ordine. Non saltarne nessuno e non generare immagini o clip in questa skill: quelle si fanno con `/fotogrammi`, dopo l'approvazione della tabella.
 
 ## 1. Controlli iniziali
-1. Leggi `PREFERENZE.md` e fai i controlli della sezione 2:
-   - `cartella_asset` impostata ed esistente, collegamenti a posto (`python3 kit/collega_asset.py --verifica`);
+1. Leggi `PREFERENZE.md` e il `.env` (`python3 kit/config.py`) e fai i controlli della sezione 2:
+   - cartella asset trovata e collegamenti a posto (`python3 kit/collega_asset.py --verifica`);
    - connettori Google Drive, Higgsfield ed ElevenLabs collegati.
-   Se manca qualcosa, avvisa l'utente e chiedi account e destinazione. Scrivi le risposte in `PREFERENZE.md`.
+   Se manca qualcosa, avvisa l'utente e chiedi account e destinazione. Scrivi le risposte nel `.env` con `python3 kit/config.py CHIAVE "valore"`.
 2. Leggi `memoria.md`.
 
 ## 2. Prodotto e tipo di video

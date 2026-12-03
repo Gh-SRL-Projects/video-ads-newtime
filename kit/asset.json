@@ -1,5 +1,5 @@
 {
-  "_nota": "Collegamenti fra il progetto e la cartella asset (cartella_asset in PREFERENZE.md). Chiave = percorso nel progetto, valore = percorso dentro la cartella asset. Per un funnel nuovo si aggiungono le sue righe qui e in 'funnel'.",
+  "_nota": "Collegamenti fra il progetto e la cartella asset (cartella asset: .env e kit/config.py). Chiave = percorso nel progetto, valore = percorso dentro la cartella asset. Per un funnel nuovo si aggiungono le sue righe qui e in 'funnel'.",
   "collegamenti": {
     "materiali/vfx-gratis": "comuni/vfx",
     "materiali/sfx-extra": "comuni/effetti-sonori",

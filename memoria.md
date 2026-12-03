@@ -5,8 +5,8 @@ Le regole stabili vanno nei file di `istruzioni/` e `prodotti/`. Lo storico fino
 
 ## Stato al 02/12/2026
 - Progetto consegnato al cliente, riorganizzato per funnel e per tipo di video.
-- **Da impostare a inizio uso:** `PREFERENZE.md` (cartella asset su Drive, copia del progetto su Drive, account di Google Drive, Higgsfield ed ElevenLabs).
-- Il progetto è diviso in `progetto` (leggero, sul computer) e `asset` (pesante, su Drive). Alla prima sessione: impostare `cartella_asset` e lanciare `python3 kit/collega_asset.py`. I video finiti delle ads già fatte non sono inclusi.
+- **Impostazioni:** nel `.env` (nella repository GitHub Gh-SRL-Projects/video-ads-newtime). La cartella asset su Drive è già indicata; account e destinazione li chiede Claude e li scrive lì.
+- Il progetto è diviso in `progetto` (leggero, sul computer) e `asset` (pesante, su Drive). Alla prima sessione: `python3 kit/collega_asset.py` (trova da solo la cartella asset dal suo ID su Drive). I video finiti delle ads già fatte non sono inclusi.
 - **Punti aperti col cliente:** vedi la sezione «Da chiedere al cliente» nel README di ogni funnel.
 
 ## Registro

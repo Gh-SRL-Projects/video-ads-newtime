@@ -6,8 +6,10 @@ echo "PROMEMORIA DI AVVIO (progetto video ads New Time). Prima di qualsiasi altr
 stato=$(cd "$P" && python3 kit/collega_asset.py --verifica 2>&1)
 echo "$stato" | sed 's/^/- /'
 if echo "$stato" | grep -q "non impostata\|non esiste"; then
-  echo "- ATTENZIONE: chiedi all'utente dove si trova la cartella asset su Drive PRIMA di salvare o generare qualcosa, scrivila in PREFERENZE.md (cartella_asset) e lancia python3 kit/collega_asset.py."
+  echo "- ATTENZIONE: cartella asset non trovata. PRIMA di salvare o generare qualcosa chiedi all'utente se Google Drive per desktop è installato e la cartella asset è sincronizzata, o dove si trova; scrivila con python3 kit/config.py CARTELLA_ASSET \"<percorso>\" e lancia python3 kit/collega_asset.py."
 fi
+vuoti=$(cd "$P" && python3 kit/config.py 2>/dev/null | grep "vuoto" | cut -d= -f1 | tr '\n' ' ')
+[ -n "$vuoti" ] && echo "- Impostazioni vuote nel .env: $vuoti. Quando servono, chiedile all'utente in chat e scrivile con python3 kit/config.py CHIAVE \"valore\" (l'utente non modifica il .env a mano; mai chiavi API o password nel .env)."
 echo "- Controlla quali connettori sono collegati: Google Drive, Higgsfield, ElevenLabs. Se ne manca uno, avvisa l'utente e chiedi quale account usare, di collegarlo e dove salvare. Non iniziare lavori che ne hanno bisogno finché non risponde."
 echo "- Prima di spendere crediti Higgsfield: un fotogramma per scena, approvato dall'utente, e costo mostrato."
 echo "- Se manca un programma necessario (ffmpeg, Python, whisper, rea-video, yt-dlp...): di' all'utente cosa manca, chiedi il permesso di installarlo e con il sì installalo tu (PREFERENZE.md, sezione 2, punto 4)."
