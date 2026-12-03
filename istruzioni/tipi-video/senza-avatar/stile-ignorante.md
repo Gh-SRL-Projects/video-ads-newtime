@@ -27,6 +27,7 @@ Ads volutamente esagerate: pop-up, esplosioni, scritte grandi, effetti sonori. V
 - Fumetti «KABOOM!», «CRASH!», «BOOM!».
 - Chiusura con il logo che sbatte e la raggiera.
 - Sottotitoli in Comic Neue Bold. Mai Comic Sans o Impact (font Microsoft).
+- **Voci gasate, da pubblicità vera** (feedback dell'utente, 03/12/2026): energia alta, entusiasmo da televendita, sorriso nella voce, mai fredde o neutre. `eleven_v4` con tag come `[excited]`, `[enthusiastic]`, `[shouting]` sulle parole chiave e punti esclamativi nel testo.
 
 ## Esempi
 - `kit/costruisci_ignorante1.py` → `ads/2026-11-coppo-ignorante-s1/`: coppo, voce del copione 1, musica Mixkit 90 BPM.

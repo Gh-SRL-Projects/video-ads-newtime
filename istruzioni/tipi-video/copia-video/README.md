@@ -48,8 +48,8 @@ Il video di riferimento non entra mai nel video finito: né un fotogramma né un
 
    Si mostra all'utente e si aspetta l'approvazione.
 4. **Riprese del prodotto:** per ogni inquadratura col prodotto si cerca nelle riprese del cliente quella più simile (inquadratura, movimento, luce). Se non c'è, si dice all'utente cosa manca e si propone un'alternativa. Il prodotto non si genera.
-5. **Personaggi e ambienti nuovi:** proposte su Higgsfield (`/fotogrammi`), approvate dall'utente.
-6. **Fotogrammi:** un fotogramma per ogni inquadratura AI, approvato prima di spendere crediti per le clip (`/fotogrammi`). Per il movimento si descrive a parole quello dell'originale (inquadratura, movimento di macchina, durata). Come riferimento di movimento si può usare la clip originale **solo** se il modello lo accetta e sullo schermo restano soltanto i nostri personaggi e ambienti.
+5. **Personaggi e ambienti nuovi:** proposte su Higgsfield (`/fotogrammi`).
+6. **Fotogrammi:** un fotogramma per ogni inquadratura AI, controllato e mostrato con la richiesta di ok sul costo delle clip (`/fotogrammi`). Per il movimento si descrive a parole quello dell'originale (inquadratura, movimento di macchina, durata). Come riferimento di movimento si può usare la clip originale **solo** se il modello lo accetta e sullo schermo restano soltanto i nostri personaggi e ambienti.
 7. **Voci e musica:** voci nuove ElevenLabs, musica nuova con lo stesso BPM (rea-video lo misura).
 8. **Montaggio** (`/monta`): stessa timeline del riferimento (tagli e durate da `video/rhythm.md`), sottotitoli e scritte rifatti con i nostri testi e il nostro stile, poi controlli e consegna.
 
@@ -57,4 +57,4 @@ Il video di riferimento non entra mai nel video finito: né un fotogramma né un
 - **Plugin:** è già nelle impostazioni del progetto (`.claude/settings.json`). Alla prima apertura l'app chiede di installarlo: va accettato.
 - **Programma** (la prima volta che serve): richiede **Python 3.10 o più recente**, ffmpeg e, per i link, yt-dlp. Se mancano, Claude chiede il permesso e li installa (`brew install python@3.12 ffmpeg yt-dlp`). Poi installa rea-video seguendo la skill rea-video (`references/setup.md`), con `PYTHON_BIN=python3.12` se il Python di sistema è più vecchio.
 - **Modello che guarda le immagini (facoltativo):** rea-video funziona anche senza, perché Claude ricontrolla da solo le inquadrature incerte. Se si collega un modello (Gemini o altri), la chiave va in un file `.env` **fuori dal progetto** e si passa con `--env-file`. Mai chiavi nei file del progetto.
-- **Generazione automatica di rea-video** (capsule-cinema, ChatCut): **non si usa.** Le clip si generano su Higgsfield con le nostre regole (fotogrammi approvati, crediti mostrati).
+- **Generazione automatica di rea-video** (capsule-cinema, ChatCut): **non si usa.** Le clip si generano su Higgsfield con le nostre regole (fotogrammi controllati, ok sulle spese sopra i 50 crediti).

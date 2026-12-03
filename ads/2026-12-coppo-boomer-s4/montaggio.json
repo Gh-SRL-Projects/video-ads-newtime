@@ -1,0 +1,1104 @@
+{
+ "uscita": "video/2026-12-coppo-boomer-s4",
+ "grade": "eq=contrast=1.08:saturation=1.15",
+ "tagli": [
+  {
+   "src": "../../materiali/sergio/clip/1020_5ebd7887.mp4",
+   "in": 0.0,
+   "telefono": 3,
+   "zoom": 0.05,
+   "dur": 2.04
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Video AI/Italy_s_Golden_Energy_Dawn.mp4",
+   "in": 1.0,
+   "telefono": 3,
+   "zoom": 0.04,
+   "transizione": {
+    "tipo": "circleopen",
+    "dur": 0.3
+   },
+   "dur": 3.44
+  },
+  {
+   "src": "../2026-12-coppo-sergio-s2/lavoro/clip/B1.mp4",
+   "in": 0.4,
+   "telefono": 3,
+   "scossa": 2.8,
+   "transizione": {
+    "tipo": "pixelize",
+    "dur": 0.3
+   },
+   "dur": 4.58
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/T1.mp4",
+   "in": 0.0,
+   "scossa": 0.0,
+   "transizione": {
+    "tipo": "fadewhite",
+    "dur": 0.25
+   },
+   "dur": 2.56
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/R1.mp4",
+   "in": 0.0,
+   "speed": 0.97,
+   "transizione": {
+    "tipo": "radial",
+    "dur": 0.35
+   },
+   "dur": 5.16
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260706151610_0198_D_A001.MP4",
+   "in": 2.0,
+   "zoom": 0.05,
+   "transizione": {
+    "tipo": "diagtl",
+    "dur": 0.3
+   },
+   "dur": 4.68
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/R3.mp4",
+   "in": 0.8,
+   "transizione": {
+    "tipo": "rectcrop",
+    "dur": 0.35
+   },
+   "dur": 3.57
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/R2.mp4",
+   "in": 2.8,
+   "transizione": {
+    "tipo": "circlecrop",
+    "dur": 0.35
+   },
+   "dur": 3.17
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/E1.mp4",
+   "in": 1.5,
+   "transizione": {
+    "tipo": "wiperight",
+    "dur": 0.3
+   },
+   "dur": 3.24
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260706151610_0198_D_A001.MP4",
+   "in": 18.0,
+   "zoom": 0.03,
+   "transizione": {
+    "tipo": "vertopen",
+    "dur": 0.3
+   },
+   "dur": 2.96
+  },
+  {
+   "src": "../../materiali/coppo/Materiale Enersun Coppo/Materiali Vari/DJI_20260716145440_0049_D_A001.MP4",
+   "in": 7.0,
+   "speed": 0.77,
+   "zoom": 0.03,
+   "transizione": {
+    "tipo": "slideleft",
+    "dur": 0.3
+   },
+   "dur": 3.24
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/E2.mp4",
+   "in": 0.0,
+   "transizione": {
+    "tipo": "diagbr",
+    "dur": 0.35
+   },
+   "dur": 2.571
+  },
+  {
+   "src": "../../materiali/sergio/nuovi/clip/T1r.mp4",
+   "in": 0.0,
+   "speed": 0.9,
+   "scossa": 0.0,
+   "transizione": {
+    "tipo": "fadewhite",
+    "dur": 0.25
+   },
+   "dur": 5.189
+  }
+ ],
+ "stili": {},
+ "testi": [],
+ "cartello": null,
+ "livello": {
+  "parole": [
+   [
+    "Abiti",
+    0.07,
+    0.25
+   ],
+   [
+    "in",
+    0.25,
+    0.35
+   ],
+   [
+    "centro",
+    0.35,
+    0.67
+   ],
+   [
+    "storico",
+    0.67,
+    1.03
+   ],
+   [
+    "in",
+    1.03,
+    1.13
+   ],
+   [
+    "Emilia-Romagna?",
+    1.13,
+    2.08
+   ],
+   [
+    "Per",
+    2.08,
+    2.56
+   ],
+   [
+    "chi",
+    2.56,
+    2.684
+   ],
+   [
+    "vive",
+    2.684,
+    2.87
+   ],
+   [
+    "in",
+    2.87,
+    3.03
+   ],
+   [
+    "un",
+    3.03,
+    3.19
+   ],
+   [
+    "borgo",
+    3.19,
+    3.58
+   ],
+   [
+    "o",
+    3.58,
+    3.66
+   ],
+   [
+    "in",
+    3.66,
+    3.86
+   ],
+   [
+    "una",
+    3.86,
+    4.059
+   ],
+   [
+    "zona",
+    4.059,
+    4.37
+   ],
+   [
+    "vincolata,",
+    4.37,
+    5.52
+   ],
+   [
+    "installare",
+    5.52,
+    5.73
+   ],
+   [
+    "i",
+    5.73,
+    5.818
+   ],
+   [
+    "pannelli",
+    5.818,
+    6.27
+   ],
+   [
+    "fotovoltaici",
+    6.27,
+    6.99
+   ],
+   [
+    "tradizionali",
+    6.99,
+    7.89
+   ],
+   [
+    "può",
+    7.89,
+    8.1
+   ],
+   [
+    "essere",
+    8.1,
+    8.26
+   ],
+   [
+    "complicato.",
+    8.26,
+    9.14
+   ],
+   [
+    "Per",
+    9.14,
+    9.45
+   ],
+   [
+    "questo",
+    9.45,
+    10.1
+   ],
+   [
+    "nasce",
+    10.1,
+    10.6
+   ],
+   [
+    "il",
+    10.6,
+    10.84
+   ],
+   [
+    "coppo",
+    10.84,
+    11.19
+   ],
+   [
+    "fotovoltaico",
+    11.19,
+    11.925
+   ],
+   [
+    "Enersun:",
+    11.925,
+    12.66
+   ],
+   [
+    "l'unica",
+    12.66,
+    13.36
+   ],
+   [
+    "soluzione",
+    13.36,
+    13.78
+   ],
+   [
+    "fotovoltaica",
+    13.78,
+    14.7
+   ],
+   [
+    "pensata",
+    14.7,
+    15.11
+   ],
+   [
+    "per",
+    15.11,
+    15.32
+   ],
+   [
+    "produrre",
+    15.32,
+    15.9
+   ],
+   [
+    "energia",
+    15.9,
+    16.54
+   ],
+   [
+    "nei",
+    16.54,
+    16.8
+   ],
+   [
+    "centri",
+    16.8,
+    17.18
+   ],
+   [
+    "storici.",
+    17.18,
+    17.82
+   ],
+   [
+    "Si",
+    17.82,
+    17.99
+   ],
+   [
+    "integra",
+    17.99,
+    18.39
+   ],
+   [
+    "con",
+    18.39,
+    18.58
+   ],
+   [
+    "la",
+    18.58,
+    18.71
+   ],
+   [
+    "copertura",
+    18.71,
+    19.38
+   ],
+   [
+    "esistente,",
+    19.38,
+    19.97
+   ],
+   [
+    "mantiene",
+    19.97,
+    20.48
+   ],
+   [
+    "l'aspetto",
+    20.48,
+    21.04
+   ],
+   [
+    "dei",
+    21.04,
+    21.23
+   ],
+   [
+    "coppi",
+    21.23,
+    21.68
+   ],
+   [
+    "tradizionali",
+    21.68,
+    22.5
+   ],
+   [
+    "e",
+    22.5,
+    22.57
+   ],
+   [
+    "non",
+    22.57,
+    22.79
+   ],
+   [
+    "crea",
+    22.79,
+    23.08
+   ],
+   [
+    "l'impatto",
+    23.08,
+    23.73
+   ],
+   [
+    "visivo",
+    23.73,
+    24.17
+   ],
+   [
+    "dei",
+    24.17,
+    24.39
+   ],
+   [
+    "pannelli",
+    24.39,
+    25.08
+   ],
+   [
+    "solari",
+    25.08,
+    25.41
+   ],
+   [
+    "a",
+    25.41,
+    25.49
+   ],
+   [
+    "vista.",
+    25.49,
+    26.07
+   ],
+   [
+    "Così",
+    26.07,
+    26.36
+   ],
+   [
+    "il",
+    26.36,
+    26.5
+   ],
+   [
+    "tuo",
+    26.5,
+    26.72
+   ],
+   [
+    "tetto",
+    26.72,
+    27.07
+   ],
+   [
+    "conserva",
+    27.07,
+    27.87
+   ],
+   [
+    "la",
+    27.87,
+    27.98
+   ],
+   [
+    "sua",
+    27.98,
+    28.143
+   ],
+   [
+    "estetica",
+    28.143,
+    28.57
+   ],
+   [
+    "originale,",
+    28.57,
+    29.24
+   ],
+   [
+    "ma",
+    29.24,
+    29.37
+   ],
+   [
+    "inizia",
+    29.37,
+    29.75
+   ],
+   [
+    "finalmente",
+    29.75,
+    30.42
+   ],
+   [
+    "a",
+    30.42,
+    30.528
+   ],
+   [
+    "produrre",
+    30.528,
+    31.08
+   ],
+   [
+    "energia",
+    31.08,
+    31.49
+   ],
+   [
+    "per",
+    31.49,
+    31.68
+   ],
+   [
+    "la",
+    31.68,
+    31.81
+   ],
+   [
+    "tua",
+    31.81,
+    32.009
+   ],
+   [
+    "casa.",
+    32.009,
+    32.479
+   ],
+   [
+    "E",
+    32.479,
+    32.54
+   ],
+   [
+    "grazie",
+    32.54,
+    32.94
+   ],
+   [
+    "al",
+    32.94,
+    33.07
+   ],
+   [
+    "fissaggio",
+    33.07,
+    33.98
+   ],
+   [
+    "senza",
+    33.98,
+    34.18
+   ],
+   [
+    "fori,",
+    34.18,
+    34.76
+   ],
+   [
+    "l'installazione",
+    34.76,
+    35.47
+   ],
+   [
+    "è",
+    35.47,
+    35.53
+   ],
+   [
+    "semplice",
+    35.53,
+    36.04
+   ],
+   [
+    "e",
+    36.04,
+    36.1
+   ],
+   [
+    "pensata",
+    36.1,
+    36.55
+   ],
+   [
+    "per",
+    36.55,
+    36.74
+   ],
+   [
+    "non",
+    36.74,
+    37.19
+   ],
+   [
+    "stravolgere",
+    37.19,
+    37.64
+   ],
+   [
+    "la",
+    37.64,
+    37.77
+   ],
+   [
+    "copertura.",
+    37.77,
+    38.68
+   ],
+   [
+    "Vuoi",
+    38.68,
+    39.03
+   ],
+   [
+    "scoprire",
+    39.03,
+    39.8
+   ],
+   [
+    "se",
+    39.8,
+    40.02
+   ],
+   [
+    "è",
+    40.02,
+    40.1
+   ],
+   [
+    "adatto",
+    40.1,
+    40.42
+   ],
+   [
+    "al",
+    40.42,
+    40.55
+   ],
+   [
+    "tuo",
+    40.55,
+    40.77
+   ],
+   [
+    "tetto?",
+    40.77,
+    41.28
+   ],
+   [
+    "Clicca",
+    41.28,
+    41.67
+   ],
+   [
+    "su",
+    41.67,
+    41.8
+   ],
+   [
+    "«Scopri",
+    41.8,
+    42.32
+   ],
+   [
+    "di",
+    42.32,
+    42.52
+   ],
+   [
+    "più»",
+    42.52,
+    42.568
+   ],
+   [
+    "e",
+    42.568,
+    42.6
+   ],
+   [
+    "richiedi",
+    42.6,
+    43.11
+   ],
+   [
+    "una",
+    43.11,
+    43.31
+   ],
+   [
+    "consulenza",
+    43.31,
+    43.98
+   ],
+   [
+    "gratuita.",
+    43.98,
+    44.43
+   ]
+  ],
+  "grafiche": [],
+  "stili": {
+   "sub": {
+    "font": "../../kit/font/ComicNeue-Bold.ttf",
+    "size": 64,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "colore_attiva": [
+     255,
+     214,
+     0,
+     255
+    ],
+    "contorno": [
+     8,
+     [
+      0,
+      0,
+      0,
+      255
+     ]
+    ],
+    "y": 0.79,
+    "y_45": 0.88,
+    "maxw": 0.82,
+    "interlinea": 1.15
+   },
+   "grafica": {
+    "font": "../../kit/font/Anton-Regular.ttf",
+    "size": 96,
+    "colore": [
+     255,
+     255,
+     255,
+     255
+    ],
+    "chiave": [
+     234,
+     91,
+     40,
+     255
+    ]
+   }
+  },
+  "escludi": [
+   [
+    0.03,
+    1.98
+   ],
+   [
+    4.3,
+    5.45
+   ],
+   [
+    5.75,
+    7.85
+   ],
+   [
+    10.6,
+    12.58
+   ],
+   [
+    20.4,
+    22.4
+   ],
+   [
+    24.3,
+    25.95
+   ],
+   [
+    41.160500000000006,
+    46.4
+   ]
+  ],
+  "opzioni": {
+   "sale": 30,
+   "scala0": 0.85,
+   "fade_in": 0.25,
+   "max_parole": 5,
+   "max_car": 30,
+   "elementi": [
+    {
+     "tipo": "wordart",
+     "t0": 0.1,
+     "t1": 1.98,
+     "testo": "CENTRO\nSTORICO?",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 150,
+     "y": 0.25,
+     "riempimento": "arcobaleno",
+     "entrata": "gira",
+     "dur_in": 0.6,
+     "stelline": true,
+     "in_45": {
+      "y": 0.3
+     }
+    },
+    {
+     "tipo": "timbro",
+     "t0": 4.3,
+     "t1": 5.45,
+     "testo": "ZONA VINCOLATA",
+     "y": 0.28,
+     "fondo": [
+      255,
+      255,
+      255,
+      240
+     ],
+     "colore": [
+      220,
+      30,
+      30,
+      255
+     ],
+     "font": "../../kit/font/Anton-Regular.ttf",
+     "size": 110,
+     "in_45": {
+      "y": 0.32
+     }
+    },
+    {
+     "tipo": "barrato",
+     "t0": 5.8,
+     "t1": 7.85,
+     "testo": "Pannelli tradizionali",
+     "y": 0.3,
+     "font": "../../kit/font/Anton-Regular.ttf",
+     "size": 92
+    },
+    {
+     "tipo": "flash",
+     "t0": 8.26,
+     "dur": 0.15
+    },
+    {
+     "tipo": "boom",
+     "t0": 8.26,
+     "t1": 9.7,
+     "testo": "CRASH!",
+     "font": "../../kit/font/Bangers-Regular.ttf",
+     "y": 0.22,
+     "r": 240,
+     "size": 150,
+     "in_45": {
+      "y": 0.27,
+      "r": 180,
+      "size": 115
+     }
+    },
+    {
+     "tipo": "flash",
+     "t0": 10.06,
+     "dur": 0.35
+    },
+    {
+     "tipo": "boom",
+     "t0": 10.08,
+     "t1": 10.8,
+     "testo": "KABOOM!",
+     "font": "../../kit/font/Bangers-Regular.ttf",
+     "y": 0.2,
+     "r": 280,
+     "size": 170,
+     "in_45": {
+      "y": 0.26,
+      "r": 200,
+      "size": 125
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 10.84,
+     "t1": 12.58,
+     "testo": "COPPO\nFOTOVOLTAICO\nENERSUN",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 84,
+     "y": 0.24,
+     "riempimento": "oro",
+     "forma": "onda",
+     "entrata": "zoom",
+     "dur_in": 0.5,
+     "stelline": true,
+     "n_stelline": 12,
+     "in_45": {
+      "y": 0.31,
+      "size": 70
+     }
+    },
+    {
+     "tipo": "fuochi",
+     "t0": 10.3,
+     "t1": 13.4,
+     "scoppi": [
+      [
+       10.3,
+       0.22,
+       0.12
+      ],
+      [
+       10.9,
+       0.78,
+       0.1
+      ],
+      [
+       11.7,
+       0.5,
+       0.08
+      ]
+     ]
+    },
+    {
+     "tipo": "sticker",
+     "t0": 20.4,
+     "t1": 22.4,
+     "icona": "check",
+     "testo": "Aspetto dei coppi tradizionali",
+     "y": 0.3,
+     "fondo": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "colore": [
+      22,
+      32,
+      56,
+      255
+     ],
+     "accento": [
+      234,
+      91,
+      40,
+      255
+     ],
+     "bordo": [
+      20,
+      20,
+      20,
+      255
+     ],
+     "font": "../../kit/font/Poppins-ExtraBold.ttf",
+     "size": 54
+    },
+    {
+     "tipo": "barrato",
+     "t0": 24.3,
+     "t1": 25.95,
+     "testo": "Pannelli a vista",
+     "y": 0.3,
+     "font": "../../kit/font/Anton-Regular.ttf",
+     "size": 92
+    },
+    {
+     "tipo": "wordart",
+     "t0": 30.45,
+     "t1": 32.4,
+     "testo": "ENERGIA!",
+     "font": "../../kit/font/ArchivoBlack-Regular.ttf",
+     "size": 170,
+     "y": 0.24,
+     "riempimento": "fuoco",
+     "entrata": "rimbalzo",
+     "dur_in": 0.7,
+     "stelline": true,
+     "n_stelline": 10,
+     "in_45": {
+      "y": 0.29
+     }
+    },
+    {
+     "tipo": "wordart",
+     "t0": 39.7,
+     "t1": 41.160500000000006,
+     "testo": "IL TUO\nTETTO?",
+     "font": "../../kit/font/ComicNeue-Bold.ttf",
+     "size": 140,
+     "y": 0.24,
+     "riempimento": "blu",
+     "entrata": "vola_sx",
+     "dur_in": 0.45,
+     "in_45": {
+      "y": 0.29
+     }
+    },
+    {
+     "tipo": "flash",
+     "t0": 41.2105,
+     "dur": 0.25
+    },
+    {
+     "tipo": "chiusura",
+     "t0": 41.2105,
+     "t1": 46.4,
+     "logo": "../../brand/enersun/logo/logo-bianco.png",
+     "bottone": "Scopri di più",
+     "accento": [
+      234,
+      91,
+      40
+     ],
+     "font": "../../kit/font/Poppins-Bold.ttf",
+     "slam": true,
+     "raggi": true,
+     "r": 470,
+     "colore_raggi": [
+      255,
+      214,
+      0
+     ],
+     "alpha_raggi": 0.4,
+     "cursore": 0.63
+    },
+    {
+     "tipo": "fuochi",
+     "t0": 42.6,
+     "t1": 46.4,
+     "scoppi": [
+      [
+       42.6,
+       0.22,
+       0.08
+      ],
+      [
+       43.4,
+       0.78,
+       0.07
+      ],
+      [
+       44.6,
+       0.4,
+       0.07
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "fx": [
+  {
+   "src": "../../materiali/vfx-gratis/pixabay/245502_large.mp4",
+   "in": 3.0,
+   "dur": 0.6,
+   "t0": 8.2,
+   "modo": "multiply",
+   "opacita": 0.5,
+   "stira": true
+  },
+  {
+   "src": "../../materiali/vfx-gratis/pixabay/212968_large.mp4",
+   "in": 0.0,
+   "dur": 1.6,
+   "t0": 10.06,
+   "modo": "screen",
+   "opacita": 0.9,
+   "speed": 1.3,
+   "larghezza": 1500,
+   "larghezza_45": 1150,
+   "cx": 540,
+   "cy": 420,
+   "cy_45": 480
+  },
+  {
+   "src": "../../materiali/vfx-gratis/pixabay/212968_large.mp4",
+   "in": 0.0,
+   "dur": 0.8,
+   "t0": 41.2105,
+   "modo": "screen",
+   "opacita": 0.55,
+   "speed": 1.5,
+   "larghezza": 2200,
+   "cx": 540,
+   "cy": 1344,
+   "cy_45": 1091
+  }
+ ],
+ "sovrapposizioni": [],
+ "audio": {
+  "mix": "lavoro/mix.wav"
+ }
+}

@@ -14,7 +14,7 @@ Catalogo dei personaggi già creati (aspetto, file, voce): `personaggi.md`.
 2. **Il prodotto non si genera mai con l'AI.** Si mostra con le riprese vere del cliente. Se una persona generata deve stare dentro o accanto al prodotto, si parte da un fotogramma vero (`start_image`). Le regole precise sono nel README del funnel.
 3. **Una voce fissa per personaggio**, sempre la stessa in tutte le ads (vedi `personaggi.md`).
 4. **Personaggi nuovi:** si propongono 2 varianti per ruolo (Nano Banana Pro, circa 2 crediti l'una). L'utente sceglie e si annota la scelta in `personaggi.md`.
-5. **Prima delle clip, un fotogramma approvato per ogni scena** (vedi `istruzioni/metodo/flusso-di-lavoro.md`).
+5. **Prima delle clip, un fotogramma controllato per ogni scena**, mostrato con la richiesta di ok sul costo (vedi `istruzioni/metodo/flusso-di-lavoro.md`).
 6. **Realismo:**
    - stile smartphone (iPhone 24 mm, tutto a fuoco, luce naturale, camera a mano);
    - niente look da spot cinema con bokeh e pose ferme: rende gli avatar «robotici» e «plasticosi»;

@@ -40,7 +40,16 @@ Regole e decisioni che valgono solo per un gruppo di video:
 | `ads/2026-10-coppo-sergio-tecnico` | copione 2 in versione tecnica, con schemi |
 | `ads/2026-10-coppo-broll-script4` | copione 4 senza Sergio, b-roll e render su fondo grafite |
 | `ads/2026-11-coppo-ignorante-s1` | copione 1 in stile «ignorante» |
+| `ads/2026-12-coppo-storia-matteo-elena` | storia con personaggi (Matteo ed Elena), script «storiella», asset tutti nuovi |
+| `ads/2026-12-coppo-sergio-s2` | Sergio presentatore, script 2 (voce V6), clip nuove: altana, cortile, mura; prodotto da riprese vere e test grandine |
+| `ads/2026-12-coppo-broll-s3` | senza avatar, b-roll e 3D, script 3 (voce V3 fuori campo), stile chiaro «tavola tecnica»; zero crediti |
+| `ads/2026-12-coppo-boomer-s4` | senza avatar, stile «ignorante» variante «boomer», script 4 (voce V4 fuori campo), musica Mixkit #267; zero crediti |
+| `ads/2026-12-coppo-canzone-s1` | senza avatar, canzone (beat pop anni '60, stile «Carosello») dallo script 1; canzone ElevenLabs Music su Higgsfield, 34,9 crediti |
+| `ads/2026-12-coppo-copia-visen` | copia della ad VISEN (0-26 s) con lo script 1: render 3D e riprese vere della posa, voce narrante nuova «Julian», musica Mixkit #267 a 115 BPM; 3,9 crediti |
+| `ads/2026-12-coppo-cartone-s2` | cartone animato 3D sullo script 2, personaggio Ottavio, prodotto solo da scene 3D del render, voce narrante «Orion»; circa 250 crediti |
+| `ads/2026-12-coppo-infografica-s3` | infografica «blueprint» sullo script 3: 5 tavole grafiche (centro storico, pannello, confronto, strati, flusso) alternate a render 3D e posa vera, voce di Sergio V3; 0 crediti |
 
 ## Da chiedere al cliente
 - Scheda tecnica: potenza, certificazioni, garanzie, posa, uso nei centri storici.
 - Conferma dei superlativi e del «vetro temprato 5 mm».
+- Landing coppo (https://www.enersun.it/landing/coppo-fotovoltaico-light, vista il 03/12/2026): in alto c'è scritto «Il pavimento fotovoltaico si installa senza permessi…» (refuso: è la pagina del coppo) e la scheda «Si installa senza permessi» contrasta con la regola sui permessi. Nelle ads si mostra solo la scheda «Non si vede».

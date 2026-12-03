@@ -70,7 +70,8 @@ asset/
 
 - Si usano i crediti del piano, mai il pagamento a consumo.
 - Si provano bozze economiche prima dei render finali e si riusano gli asset già fatti.
-- **Prima di ogni generazione su Higgsfield che spende crediti, l'utente vede e approva un fotogramma di ogni scena.** Il fotogramma è un'immagine (generata a basso costo, circa 2 crediti, oppure presa dalle riprese vere). Solo dopo l'approvazione si genera la clip. Anche per l'immagine si mostra prima il costo.
+- **Approvazioni: solo per le spese grosse** *(richiesta dell'utente, 03/12/2026, vale per tutto il progetto)*. Claude chiede l'ok solo prima di un lotto che costa **più di 50 crediti** (di solito le clip) e, come prima, prima di scaricare file o di cose irreversibili. Tutto il resto lo fa da solo e lo mostra a cose fatte, con il costo: script e tabelle, scelte creative, fotogrammi, prove di stile, voci, musica, montaggi.
+- **I fotogrammi restano obbligatori prima delle clip.** Si generano (circa 1,5-2 crediti l'uno), Claude li controlla per gli errori visivi (`istruzioni/metodo/flusso-di-lavoro.md`, sezione 3) e li mostra all'utente **insieme** alla richiesta di ok per le clip, con costo del lotto e saldo. Nessuna clip parte da un fotogramma con errori.
 - Dopo ogni lotto si annotano in `memoria.md` cosa è stato generato e quanti crediti ha usato.
 
 ## 6. Pull da GitHub e copia del progetto su Drive (automatici)

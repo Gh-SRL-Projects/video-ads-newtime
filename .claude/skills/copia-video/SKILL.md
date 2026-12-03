@@ -53,7 +53,7 @@ Le regole complete sono in `istruzioni/tipi-video/copia-video/README.md`: leggil
 
 ## 4. Generazione e montaggio
 1. `/fotogrammi`:
-   - personaggi nuovi e un fotogramma per ogni inquadratura AI, approvati prima delle clip;
+   - personaggi nuovi e un fotogramma per ogni inquadratura AI, controllati prima delle clip;
    - nel prompt delle clip descrivi il movimento dell'originale (inquadratura, movimento di macchina, durata).
 2. Voci nuove (ElevenLabs) e musica nuova con lo stesso BPM.
 3. `/monta`, sulla timeline del riferimento: tagli e durate da `video/rhythm.md`; sottotitoli e scritte con i nostri testi e il nostro stile.

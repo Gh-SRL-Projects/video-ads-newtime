@@ -6,7 +6,7 @@ Account e connettori: vedi `PREFERENZE.md`. I prezzi sono quelli visti a ottobre
 - **Regole d'uso:**
   - crediti del piano (`use_unlim: false`);
   - saldo con `balance` prima di ogni lotto;
-  - **fotogramma approvato prima di ogni clip** (vedi `flusso-di-lavoro.md`).
+  - **fotogramma controllato prima di ogni clip, ok dell'utente sul costo delle clip** (vedi `flusso-di-lavoro.md`).
 - **Immagini:** Nano Banana Pro a 1k, circa 2 crediti l'una. Higgsfield la registra come `nano_banana_2`.
   - Per un look più realistico della pelle funziona il ritocco con Nano Banana a 4K e un prompt tipo «real unretouched iPhone photo: pores, fine lines, redness, uneven tone, stubble, flyaway, oily shine, sensor noise; do not beautify».
   - Soul 2.0 cambia la persona. Kling O1 deforma. L'upscale bytedance leviga troppo.
@@ -25,7 +25,10 @@ Account e connettori: vedi `PREFERENZE.md`. I prezzi sono quelli visti a ottobre
 - **Caricare un file:** `media_upload`, poi PUT del file, poi `media_confirm`. L'audio si carica come mp3 con tipo `audio/mpeg`.
 
 ## ElevenLabs
-- **Voci:** `eleven_v4` con i tag di intonazione. Una voce fissa per ogni personaggio, scelta dalla libreria con il suo `voice_id`. Catalogo in `istruzioni/tipi-video/con-avatar/personaggi.md`.
+- **Voci: sempre `eleven_v4`, il modello espressivo, per tutte le voci** (personaggi, narratori, presentatori, battute). Regola globale dell'utente, 03/12/2026.
+  - Le voci devono essere **espressive**, recitate come in una pubblicità vera: mai piatte o fredde. Si usano i tag di intonazione tra parentesi quadre (`[excited]`, `[warm]`, `[ironic]`, `[surprised]`…) e la punteggiatura per dare ritmo; nella prova si sceglie la presa più viva.
+  - Niente modelli più vecchi o voci «preset» di altri servizi (per esempio `text2speech_v2` di Higgsfield) se non danno `eleven_v4`. Se ElevenLabs non ha crediti, si chiede all'utente prima di ripiegare su altro.
+  - Una voce fissa per ogni personaggio, scelta dalla libreria con il suo `voice_id`. Catalogo in `istruzioni/tipi-video/con-avatar/personaggi.md`.
 - **Mai accelerare la voce o tagliare le pause** dopo la generazione: se è lunga si accorcia il testo.
 - **Voice Changer** (`eleven_multilingual_sts_v2`): cambia la voce di una clip tenendo il labiale.
   - Converte in «voce» anche rumori e risate: si tengono solo i tratti con le parole, ripuliti.

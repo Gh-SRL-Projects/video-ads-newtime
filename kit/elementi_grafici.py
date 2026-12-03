@@ -38,6 +38,16 @@ Schemi tecnici (stile progetto: linee sottili su pannello scuro, si disegnano pr
             {y, colore, accento, etichette: [[t, testo], ...]}
 - flusso:   schema del funzionamento SOLE → CELLA FOTOVOLTAICA → CASA con impulsi di energia lungo le frecce
             {y, colore, accento, nodi: [[icona, testo], ...]}
+Stile «infografica blueprint» (schemi a linee chiare su fondo blu disegno tecnico, etichette Oswald):
+- tavola:    cornice con tacche agli angoli e cartiglio in alto a destra («TAV. 01» + titolo)   {numero, titolo, colore, accento}
+- skyline:   centro storico a linee (case con tetti a coppi, campanile, cupola) che si disegna da sinistra a destra;
+             a «t_pin» cade un segnaposto sul tetto centrale   {y, colore, accento, t_pin, dur_disegno}
+- strati:    spaccato del coppo: strati ad arco che scendono uno alla volta con l'etichetta a destra; «evidenzia» accende
+             un'etichetta, a «t_luce» il sole manda la luce fino alla cella che si accende, a «t_energia» gli impulsi
+             scendono dalla cella alla scatola di giunzione
+             {y, passo, strati: [[t, testo, colore | "cella" | "box", spessore]], evidenzia: [[t0, t1, k]], cella (indice),
+              t_luce, t_energia, colore, accento}
+- confronto: due coppi affiancati, uguali, con etichetta sotto e segno «=» tra i due   {y, sinistra, destra, t_uguale}
 Stile «ignorante» (fumetto):
 - boom:       esplosione da fumetto a punte con scritta (es. «BOOM!»), entra di colpo e respira   {testo, font, size, r, y, fuori, dentro, colore}
 - raggiera:   raggi che ruotano piano dietro un titolo, sfumati al bordo   {y, r, colore_raggi, alpha_raggi, n_raggi, vel_raggi}
@@ -375,6 +385,109 @@ def _stella(d, x, y, r, col):
     """Stellina a quattro punte (brillantino)."""
     q = r * 0.22
     d.polygon([(x, y - r), (x + q, y - q), (x + r, y), (x + q, y + q), (x, y + r), (x - q, y + q), (x - r, y), (x - q, y - q)], fill=col)
+
+
+# --- stile «infografica blueprint»
+KIT_FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "font")
+OSWALD = os.path.join(KIT_FONT, "Oswald[wght].ttf")
+
+
+def _arco(xa, xb, y, h, n=48):
+    """Punti dell'arco di un coppo visto di testa: da xa a xb, sommità h px sopra la base y."""
+    return [(xa + (xb - xa) * i / n, y - h * math.sin(math.pi * i / n)) for i in range(n + 1)]
+
+
+def _banda(xa, xb, y, h, sp):
+    """Poligono di una banda ad arco spessa sp (strato del coppo)."""
+    su = _arco(xa, xb, y, h)
+    giu = [(x, yy + sp) for x, yy in _arco(xa + 4, xb - 4, y, h - 2)][::-1]
+    return su + giu
+
+
+def _skyline(W, col, acc):
+    """Centro storico a linee su livello trasparente W x 720; restituisce (immagine, punto del segnaposto)."""
+    H = 720
+    S = 2
+    im = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    lw = 4 * S
+    base = 660 * S
+    L = col + (235,)
+    A = acc + (255,)
+    pin = None
+
+    def coppi(poly, passo=26):
+        """Riempie il triangolo del tetto con file di coppi (archetti) in colore accento."""
+        m = Image.new("L", im.size, 0)
+        ImageDraw.Draw(m).polygon(poly, fill=255)
+        t = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        td = ImageDraw.Draw(t)
+        y0 = min(p[1] for p in poly); y1 = max(p[1] for p in poly)
+        x0 = min(p[0] for p in poly); x1 = max(p[0] for p in poly)
+        r = 0
+        yy = y0 + 8 * S
+        while yy < y1:
+            off = (r % 2) * passo * S / 2
+            xx = x0 - passo * S + off
+            while xx < x1:
+                td.arc([xx, yy - 9 * S, xx + passo * S, yy + 9 * S], 180, 360, fill=acc + (200,), width=3 * S)
+                xx += passo * S
+            yy += 20 * S; r += 1
+        t.putalpha(Image.composite(t.getchannel("A"), Image.new("L", im.size, 0), m))
+        im.alpha_composite(t)
+
+    def casa(x, w, h, tetto=0.32, finestre=2, piani=2):
+        nonlocal pin
+        x, w, h = x * S, w * S, h * S
+        top = base - h
+        d.rectangle([x, top, x + w, base], outline=L, width=lw)
+        rh = w * tetto
+        poly = [(x - 14 * S, top), (x + w / 2, top - rh), (x + w + 14 * S, top)]
+        coppi(poly)
+        d.line(poly + [poly[0]], fill=A, width=lw)
+        for pz in range(piani):
+            for f in range(finestre):
+                fw = w / (finestre * 2 + 1)
+                fx = x + fw * (1 + 2 * f)
+                fy = top + h * (0.14 + pz * 0.42)
+                fh = h * 0.24
+                d.rectangle([fx, fy + fw / 2, fx + fw, fy + fh], outline=L, width=3 * S)
+                d.arc([fx, fy, fx + fw, fy + fw], 180, 360, fill=L, width=3 * S)
+        return (x + w / 2) / S, (top - rh) / S
+
+    casa(30, 150, 250, finestre=2)
+    # campanile
+    x, w = 200 * S, 90 * S
+    top = base - 470 * S
+    d.rectangle([x, top, x + w, base], outline=L, width=lw)
+    d.rectangle([x - 8 * S, top - 14 * S, x + w + 8 * S, top], outline=L, width=lw)
+    for k in range(2):
+        d.arc([x + 14 * S + k * 34 * S, top + 40 * S, x + 42 * S + k * 34 * S, top + 70 * S], 180, 360, fill=L, width=3 * S)
+        d.line([(x + 14 * S + k * 34 * S, top + 55 * S), (x + 14 * S + k * 34 * S, top + 110 * S)], fill=L, width=3 * S)
+        d.line([(x + 42 * S + k * 34 * S, top + 55 * S), (x + 42 * S + k * 34 * S, top + 110 * S)], fill=L, width=3 * S)
+    d.line([(x - 8 * S, top - 14 * S), (x + w / 2, top - 120 * S), (x + w + 8 * S, top - 14 * S)], fill=A, width=lw)
+    d.line([(x + w / 2, top - 120 * S), (x + w / 2, top - 160 * S)], fill=L, width=3 * S)
+    d.line([(x + w / 2 - 14 * S, top - 145 * S), (x + w / 2 + 14 * S, top - 145 * S)], fill=L, width=3 * S)
+    pin = casa(310, 230, 300, tetto=0.36, finestre=3)
+    # cupola su tamburo
+    cx, r = 690 * S, 110 * S
+    tb = base - 260 * S
+    d.rectangle([cx - r, tb, cx + r, base], outline=L, width=lw)
+    for k in range(4):
+        fx = cx - r + (k + 0.6) * r / 2.2
+        d.arc([fx, tb + 40 * S, fx + 30 * S, tb + 70 * S], 180, 360, fill=L, width=3 * S)
+        d.line([(fx, tb + 55 * S), (fx, tb + 120 * S)], fill=L, width=3 * S)
+        d.line([(fx + 30 * S, tb + 55 * S), (fx + 30 * S, tb + 120 * S)], fill=L, width=3 * S)
+    d.chord([cx - r, tb - r, cx + r, tb + r], 180, 360, outline=A, width=lw)
+    for k in (-0.5, 0, 0.5):
+        d.arc([cx - r * abs(k) - 2, tb - r, cx + r * abs(k) + 2, tb + r], 180, 360, fill=acc + (150,), width=2 * S) if k else \
+            d.line([(cx, tb - r), (cx, tb)], fill=acc + (150,), width=2 * S)
+    d.rectangle([cx - 16 * S, tb - r - 46 * S, cx + 16 * S, tb - r], outline=L, width=3 * S)
+    d.line([(cx, tb - r - 46 * S), (cx, tb - r - 80 * S)], fill=L, width=3 * S)
+    casa(812, 140, 220, finestre=2)
+    casa(968, 112, 330, finestre=1, piani=2)
+    d.line([(0, base), (W * S, base)], fill=L, width=lw)
+    return im.resize((W, H), Image.LANCZOS), pin
 
 
 class Elementi:
@@ -923,6 +1036,153 @@ class Elementi:
                                         u = ((fase * 0.9 + m / 3) % 1.0)
                                         px = xa + (xb - xa) * u
                                         d.ellipse([px - 8, ys - 8, px + 8, ys + 8], fill=acc + (a,))
+            elif tp == "tavola":
+                col = tuple(e.get("colore", [150, 190, 235]))[:3]
+                acc = tuple(e.get("accento", [247, 92, 3]))[:3]
+                q = _ease(fase / 0.4) * alpha
+                _tacche(d, 34, 34, W - 34, H - 34, col + (int(170 * q),), 70, 3)
+                ft = self._fnt(OSWALD, 46, 700)
+                fs = self._fnt(OSWALD, 28, 500)
+                yt = self.yf(e.get("y", 0.07), H) * H
+                n_ = f"TAV. {e.get('numero', '01')}"
+                tit = e.get("titolo", "").upper()
+                wn, wt = d.textlength(n_, font=ft), d.textlength(tit, font=fs)
+                xr = W - 70
+                d.rectangle([xr - max(wn, wt) - 24, yt - 12, xr + 14, yt + 102], outline=col + (int(150 * q),), width=2)
+                d.line([(xr - max(wn, wt) - 24, yt + 58), (xr + 14, yt + 58)], fill=col + (int(150 * q),), width=2)
+                d.text((xr - wn, yt - 4), n_, font=ft, fill=acc + (int(255 * q),))
+                d.text((xr - wt, yt + 64), tit, font=fs, fill=(235, 242, 252, int(255 * q)))
+            elif tp == "skyline":
+                col = tuple(e.get("colore", [235, 242, 252]))[:3]
+                acc = tuple(e.get("accento", [247, 92, 3]))[:3]
+                k_ = ("skyline", W)
+                if k_ not in self.cache:
+                    self.cache[k_] = _skyline(W, col, acc)
+                im, (px, py) = self.cache[k_]
+                p = _ease(fase / e.get("dur_disegno", 1.6))
+                cy = self.yf(e.get("y", 0.5), H) * H
+                y0 = int(cy - im.height / 2)
+                from PIL import ImageChops
+                m = Image.new("L", im.size, 0)
+                ImageDraw.Draw(m).rectangle([0, 0, int(im.width * p), im.height], fill=int(255 * alpha))
+                l2 = im.copy(); l2.putalpha(ImageChops.multiply(im.getchannel("A"), m))
+                c.alpha_composite(l2, (0, y0))
+                if p < 1:   # punta della «matita» che disegna
+                    xp = im.width * p
+                    d.line([(xp, y0 + 20), (xp, y0 + im.height - 30)], fill=acc + (int(160 * alpha),), width=3)
+                tp_ = e.get("t_pin")
+                if tp_ is not None and t >= tp_:
+                    r_ = _ease((t - tp_) / 0.35)
+                    s_ = 150
+                    ic = icona("pin", s_, (10, 26, 46, 255), acc + (255,), t - tp_)
+                    ic.putalpha(ic.getchannel("A").point(lambda v: int(v * r_ * alpha)))
+                    yy = y0 + py - s_ * 0.92 - 160 * (1 - r_)
+                    d.ellipse([px - 46 * r_, y0 + py - 10, px + 46 * r_, y0 + py + 10], fill=(0, 0, 0, int(90 * r_ * alpha)))
+                    c.alpha_composite(ic, (int(px - s_ / 2), int(yy)))
+            elif tp == "strati":
+                col = tuple(e.get("colore", [235, 242, 252]))[:3]
+                acc = tuple(e.get("accento", [247, 92, 3]))[:3]
+                strati = e["strati"]
+                n = len(strati)
+                passo = e.get("passo", 100)
+                cy = self.yf(e.get("y", 0.47), H) * H
+                top = cy - passo * (n - 1) / 2
+                xa, xb, ha = e.get("x0", 70), e.get("x1", 500), e.get("h_arco", 62)
+                xl = e.get("x_etichette", 590)
+                fl = self._fnt(OSWALD, e.get("size", 40), 600)
+                ev = e.get("evidenzia", [])
+                kc = e.get("cella", 4)
+                tl, te = e.get("t_luce"), e.get("t_energia")
+                glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
+                lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+                pos = []
+                for k, (tt, testo, cs, sp) in enumerate(strati):
+                    r_ = _ease((t - tt) / 0.4)
+                    yk = top + k * passo - 70 * (1 - r_)
+                    pos.append(yk)
+                    if r_ <= 0:
+                        continue
+                    a = int(255 * r_ * alpha)
+                    if cs == "box":   # scatola di giunzione con i due cavi
+                        bx, bw = (xa + xb) / 2, 90
+                        ld.rectangle([bx - bw / 2, yk - 34, bx + bw / 2, yk + 6], fill=(30, 36, 46, a), outline=col + (a,), width=3)
+                        for sx in (-1, 1):
+                            ld.line([(bx + sx * bw / 2, yk - 14), (bx + sx * 190, yk - 14)], fill=col + (a,), width=5)
+                            ld.rectangle([bx + sx * 190 - 14, yk - 24, bx + sx * 190 + 14, yk - 4], fill=col + (a,))
+                        ye = yk - 14
+                    else:
+                        fc = (22, 52, 160) if cs == "cella" else tuple(cs)[:3]
+                        fa = 235 if cs == "cella" else (110 if sum(fc) > 600 else 230)
+                        acceso = cs == "cella" and tl is not None and t >= tl + 0.45
+                        if acceso:
+                            pul = 0.7 + 0.3 * math.sin((t - tl) * 7)
+                            gd.polygon(_banda(xa - 14, xb + 14, yk + 6, ha + 8, sp + 16), fill=acc + (int(150 * pul * alpha),))
+                            fc = tuple(int(fc[i] + (acc[i] - fc[i]) * 0.25 * pul) for i in range(3))
+                        ld.polygon(_banda(xa, xb, yk, ha, sp), fill=fc + (int(fa * r_ * alpha),), outline=col + (a,))
+                        if cs == "cella":   # celle: trattini sulla banda
+                            for xx in range(int(xa) + 30, int(xb) - 20, 36):
+                                yy = yk - ha * math.sin(math.pi * (xx - xa) / (xb - xa))
+                                ld.line([(xx, yy + 2), (xx, yy + sp - 2)], fill=(140, 170, 255, a), width=2)
+                        ye = yk + sp / 2
+                    # linea di richiamo ed etichetta
+                    q = _ease((t - tt - 0.15) / 0.35)
+                    if q > 0:
+                        x_ = xb + 12 + (xl - 20 - xb - 12) * q
+                        ld.line([(xb + 12, ye), (x_, ye)], fill=col + (int(170 * alpha),), width=2)
+                        ld.ellipse([xb + 6, ye - 6, xb + 18, ye + 6], fill=col + (int(230 * alpha),))
+                        on = any(a0 <= t < a1 and kk == k for a0, a1, kk in ev)
+                        tw = ld.textlength(testo, font=fl)
+                        bh = fl.size * 1.45
+                        if on:
+                            ld.rectangle([xl - 12, ye - bh / 2, xl + tw + 12, ye + bh / 2], fill=acc + (int(255 * q * alpha),))
+                        ld.text((xl, ye - fl.size * 0.72), testo, font=fl,
+                                fill=((10, 20, 36) if on else (235, 242, 252)) + (int(255 * q * alpha),))
+                if tl is not None and t >= tl:   # il sole manda la luce attraverso gli strati fino alla cella
+                    p = _ease((t - tl) / 0.5)
+                    sx_, sy_ = (xa + xb) / 2, top - ha - e.get("sole_dy", 120)
+                    ic = icona("sole", 130, (10, 26, 46, 255), (255, 206, 64, 255), t - tl)
+                    ic.putalpha(ic.getchannel("A").point(lambda v: int(v * min(1, p * 2) * alpha)))
+                    c.alpha_composite(ic, (int(sx_ - 65), int(sy_ - 65)))
+                    yc = pos[kc] - ha
+                    for dx in (-110, 0, 110):
+                        xe, ye_ = sx_ + dx, sy_ + 60 + (yc - sy_ - 60) * p
+                        for w_, a_ in ((26, 50), (10, 120), (4, 240)):
+                            gd.line([(sx_ + dx * 0.3, sy_ + 60), (xe, ye_)], fill=(255, 214, 120, int(a_ * alpha)), width=w_)
+                if te is not None and t >= te:   # impulsi dalla cella alla scatola di giunzione
+                    ya_, yb_ = pos[kc] + 10, pos[-1] - 30
+                    xm = (xa + xb) / 2
+                    for m_ in range(4):
+                        u = ((t - te) * 0.9 + m_ / 4) % 1.0
+                        yy = ya_ + (yb_ - ya_) * u
+                        gd.ellipse([xm - 9, yy - 9, xm + 9, yy + 9], fill=acc + (int(255 * alpha),))
+                c.alpha_composite(glow.filter(ImageFilter.GaussianBlur(2)))
+                c.alpha_composite(lay)
+            elif tp == "confronto":
+                col = tuple(e.get("colore", [235, 242, 252]))[:3]
+                acc = tuple(e.get("accento", [247, 92, 3]))[:3]
+                cy = self.yf(e.get("y", 0.47), H) * H
+                fl = self._fnt(OSWALD, 46, 600)
+                cotto = (196, 98, 58)
+                for k, (cx, testo) in enumerate(((W * 0.27, e["sinistra"]), (W * 0.73, e["destra"]))):
+                    r_ = _ease((fase - k * 0.35) / 0.45)
+                    if r_ <= 0:
+                        continue
+                    a = int(255 * r_ * alpha)
+                    hw = 190
+                    yk = cy + 40 * (1 - r_)
+                    d.polygon(_banda(cx - hw, cx + hw, yk, 120, 34), fill=cotto + (a,), outline=col + (a,))
+                    d.line(_arco(cx - hw * 0.7, cx + hw * 0.7, yk - 6, 100)[6:-6], fill=(255, 210, 180, int(a * 0.6)), width=4)
+                    tw = d.textlength(testo, font=fl)
+                    d.text((cx - tw / 2, yk + 70), testo, font=fl, fill=col + (a,))
+                    if k == 1:
+                        d.rectangle([cx - tw / 2, yk + 140, cx - tw / 2 + tw * r_, yk + 146], fill=acc + (a,))
+                tu = e.get("t_uguale")
+                if tu is not None and t >= tu:
+                    q = _molla((t - tu) / 0.4)
+                    w_ = 46 * q
+                    for dy_ in (-16, 16):
+                        d.rounded_rectangle([W / 2 - w_, cy - 50 + dy_ - 6, W / 2 + w_, cy - 50 + dy_ + 6], radius=4,
+                                            fill=acc + (int(255 * alpha),))
             elif tp == "chiusura":
                 g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
                 y_g = int(H * 0.52)

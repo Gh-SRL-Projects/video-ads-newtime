@@ -13,6 +13,16 @@ Tutti i personaggi sono inventati e generati da testo. Quando se ne crea uno nuo
   - Le voci complete degli script 1-4 sono nelle tracce separate in `materiali/sergio/separati/`; le parole con i tempi sono in `materiali/sergio/parole/`.
 - **Regole:** vedi `presentatore.md`. Il nome «Sergio» è solo interno.
 
+## Matteo ed Elena: storia del coppo (in uso dal 03/12/2026)
+Coppia sui 50 anni in centro storico, `ads/2026-12-coppo-storia-matteo-elena`. Generati solo da testo (Nano Banana Pro 1k). Proposte e scelte in `ads/2026-12-coppo-storia-matteo-elena/lavoro/personaggi/`.
+
+| Personaggio | Immagine scelta | Aspetto | Voce | voice_id |
+|---|---|---|---|---|
+| Matteo | `matteo-A.png` (job `b5cb46ee`) | 50 anni, capelli brizzolati corti, barba corta grigio-castana, occhi castani, camicia azzurra con maniche arrotolate, chino blu, fede | **Higgsfield «Andre»** (`text2speech_v2`, variante `elevenlabs`, preset); descrizione per Seedance «warm low mature male voice, expressive» | `f1e8226e-2248-4d5f-b43c-0a79e9949dbf` |
+| Elena | `elena-B.png` (job `65b90546`) | circa 50 anni, capelli castani sciolti alle spalle con qualche filo grigio, occhi nocciola, maglione panna, piccoli cerchi d'oro alle orecchie | **Higgsfield «Gia»** (`text2speech_v2`, variante `elevenlabs`, preset); descrizione per Seedance «warm mature female voice, lively, lightly ironic» | `530df032-c311-483b-a750-cb3c9e1bcdfd` |
+
+**Da rifare alla prossima storia:** le voci vanno rigenerate con `eleven_v4` espressivo (regola in `istruzioni/metodo/strumenti-ai.md`); quelle Higgsfield sotto erano un test. Voci Higgsfield scelte il 03/12/2026 al posto delle ElevenLabs (Felice Munarò `YWXroL1TL4NDznxN5Cy4`, Valeria `DrXMEEZ3ZiRzhi81CK7I`) perché l'account ElevenLabs era a 0 crediti; scelta fatta su misura di timbro, espressività e chiarezza fra 4 candidate per ruolo. Costo 0,3 crediti a battuta. I tag d'espressione tra parentesi quadre (`[ironic]`, `[surprised]`) funzionano e non vengono letti. Whisper trascrive «temprato» come «temperato» anche quando la pronuncia è giusta: si controlla contando le sillabe.
+
 ## Protagonista 35 anni: primo avatar del coppo (superato da Sergio)
 - Uomo di 35 anni, sintetico, generato da testo.
 - Foto: `cast/protagonista/v1-v4.png`; versione più realistica `v3_realistico.png`.

@@ -13,7 +13,7 @@ Voce fuori campo (o voce di un finale esistente) su riprese vere, render del pro
   - T3: il sole accende la cella e l'energia corre lungo il cavo, con il prodotto semitrasparente («visto da dentro»).
 - **Flusso di energia:** E1 (prodotto → casa, luci che si accendono), E2 (tetto al tramonto).
 - La composizione del prodotto (strati, materiali) si prende da `prodotti/<prodotto>/dati-prodotto.md`, con il render come fonte.
-- Prima delle clip, i fotogrammi di partenza vanno approvati dall'utente.
+- Prima delle clip, i fotogrammi di partenza si controllano e si mostrano all'utente con la richiesta di ok sul costo.
 
 ## Schemi
 - Elementi `sezione` e `flusso` in `kit/elementi_grafici.py`, in stile tavola tecnica.

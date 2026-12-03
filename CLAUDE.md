@@ -66,12 +66,12 @@ Ogni informazione si scrive **una volta sola**, al livello giusto: gli altri fil
 ## Regole di lavoro
 - Lingua: italiano.
 - **Prima il testo, poi le immagini.** Ordine:
-  1. script approvato;
-  2. tabella *tempo | voce | scena | fonte | testo a schermo* mostrata all'utente;
-  3. un fotogramma per ogni scena, approvato;
+  1. script;
+  2. tabella *tempo | voce | scena | fonte | testo a schermo*;
+  3. un fotogramma per ogni scena, controllato per gli errori visivi;
   4. solo dopo si generano le clip.
   Dettagli in `istruzioni/metodo/flusso-di-lavoro.md`.
-- **Prima di spendere crediti Higgsfield, l'utente approva un fotogramma di ogni scena.** Si mostra sempre il costo stimato.
+- **L'utente approva solo le spese grosse:** prima di un lotto sopra i 50 crediti (di solito le clip) si mostrano fotogrammi, costo e saldo e si aspetta l'ok. Il resto Claude lo fa da solo e lo mostra a cose fatte (`PREFERENZE.md`, sezione 5).
 - **Mai inventare dati di prodotto** (potenza, rendimento, risparmio, garanzie, incentivi): si usano solo quelli in `prodotti/<prodotto>/dati-prodotto.md`, con la loro fonte.
 - Se una nuova informazione contraddice una regola già scritta:
   1. avvisare l'utente, mostrando la vecchia e la nuova;

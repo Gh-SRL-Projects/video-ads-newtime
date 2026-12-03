@@ -61,7 +61,7 @@ def allinea(script, parole_whisper):
     return out
 
 
-def frasi(parole, escludi=(), max_parole=6, max_car=34, min_parole=3):
+def frasi(parole, escludi=(), max_parole=6, max_car=34, min_parole=3, max_unione=1.45):
     """Spezza le parole in frasi brevi; salta quelle coperte da una grafica (escludi = [(t0, t1)])."""
     out, cur = [], []
     for w, a, b in parole:
@@ -82,7 +82,7 @@ def frasi(parole, escludi=(), max_parole=6, max_car=34, min_parole=3):
     for fr in out:
         prev = unite[-1] if unite else None
         if (prev and len(fr) <= 2 and fr[0][1] - prev[-1][2] < 0.4 and prev[-1][0][-1] not in ".?!"
-                and len(" ".join(x[0] for x in prev + fr)) <= max_car * 1.45):
+                and len(" ".join(x[0] for x in prev + fr)) <= max_car * max_unione):
             unite[-1] = prev + fr
         else:
             unite.append(fr)
@@ -266,13 +266,15 @@ def incolla(canvas, img, cx, cy, scala, alpha):
 
 
 def genera(out, W, H, T, parole, grafiche, stili, escludi=(), chiavi=(), maiuscolo_sub=False, maiuscolo_gra=False,
-           fade_in=0.32, fade_out=0.16, sale=36, scala0=0.94, max_parole=6, max_car=34, elementi=(), min_parole=3):
+           fade_in=0.32, fade_out=0.16, sale=36, scala0=0.94, max_parole=6, max_car=34, elementi=(), min_parole=3,
+           max_unione=1.45):
     """parole: [(parola, inizio, fine)] dello script; grafiche: [dict(t0, t1, testo)];
     escludi: altri intervalli senza sottotitoli (es. il cartello finale, che ha già il suo testo)."""
     sub, gra = Stile(stili["sub"]), Stile(stili["grafica"])
     chiavi = {norm(c) for c in chiavi}
     fr = frasi(parole, escludi=[(g["t0"], g["t1"]) for g in grafiche] + [tuple(e) for e in escludi],
-               max_parole=max_parole, max_car=max_car, min_parole=min_parole)
+               max_parole=max_parole, max_car=max_car, min_parole=min_parole,
+               max_unione=max_unione)
     # ogni frase resta fino all'arrivo della successiva (massimo 0,6 s di coda), senza sovrapporsi
     eventi = []
     for i, p in enumerate(fr):

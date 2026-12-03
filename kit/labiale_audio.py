@@ -19,7 +19,7 @@ from allinea_labiale import spettro
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000
-SERGIO = re.compile(r"^(10\d\d_[0-9a-f]{8}|N\d+)(w)?\.mp4$")
+SERGIO = re.compile(r"^(10\d\d_[0-9a-f]{8}|N\d+|S\d+)(w)?\.mp4$")
 MARGINE = 0.6   # s di raccordo nelle riprese vicine senza Sergio
 RMAX = 1.25     # velocità massima della voce rispetto all'originale (e 1/RMAX la minima)
 
