@@ -73,20 +73,19 @@ asset/
 - **Prima di ogni generazione su Higgsfield che spende crediti, l'utente vede e approva un fotogramma di ogni scena.** Il fotogramma è un'immagine (generata a basso costo, circa 2 crediti, oppure presa dalle riprese vere). Solo dopo l'approvazione si genera la clip. Anche per l'immagine si mostra prima il costo.
 - Dopo ogni lotto si annotano in `memoria.md` cosa è stato generato e quanti crediti ha usato.
 
-## 6. Aggiornare la copia del progetto su Drive
+## 6. Pull da GitHub e copia del progetto su Drive (automatici)
 
-**Quando chiedere:**
+**Pull:** a inizio sessione l'hook di avvio fa da solo `git pull --ff-only` da GitHub. Se il pull non riesce (modifiche locali non salvate o storie divergenti), Claude lo dice all'utente e risolve prima di lavorare.
+
+**Copia su Drive:** si aggiorna **automaticamente, senza chiedere**:
+- a inizio sessione, subito dopo il pull;
 - dopo la generazione di video o clip (a fine `/monta` o `/fotogrammi`);
 - quando l'utente aggiunge asset: materiali, personaggi, musica, loghi;
 - quando cambiano istruzioni, regole, dati di prodotto o funnel.
 
-In questi casi Claude chiede all'utente: **«Aggiorno anche la copia del progetto su Drive?»**. Se `REPO_DRIVE` nel `.env` è vuoto, chiede prima dove si trova.
+Comando: `python3 kit/sincronizza_repo.py --esegui`. Poi si dice all'utente in una riga quanti file sono stati aggiornati. Se `REPO_DRIVE` nel `.env` è vuoto o non esiste su questo computer, si chiede dove si trova la copia (o se non c'è).
 
-**Come si aggiorna:**
-1. `python3 kit/sincronizza_repo.py`: prova a vuoto. Si mostra all'utente l'elenco dei file nuovi o aggiornati.
-2. Dopo l'ok: `python3 kit/sincronizza_repo.py --esegui`.
-
-Lo script copia solo testi, istruzioni e codice, e solo se più nuovi di quelli su Drive. Non cancella niente. Gli asset nuovi vanno nella cartella asset (sezione 3), che è già su Drive: non serve sincronizzarli. Se sono nuovi materiali di un funnel, si annotano nel README del funnel, così la sincronizzazione porta anche l'inventario.
+Lo script copia solo testi, istruzioni e codice, e solo se più nuovi di quelli su Drive. Non cancella niente. Gli asset nuovi vanno nella cartella asset (sezione 3), che è già su Drive: non serve sincronizzarli. Se sono nuovi materiali di un funnel, si annotano nel README del funnel, così la sincronizzazione porta anche l'inventario. Per vedere prima cosa cambierebbe: `python3 kit/sincronizza_repo.py` (prova a vuoto).
 
 ## 7. Librerie gratuite (royalty free)
 

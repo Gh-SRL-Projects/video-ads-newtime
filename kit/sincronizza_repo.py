@@ -14,7 +14,7 @@ if os.path.realpath(D) == os.path.realpath(R):
     sys.exit("REPO_DRIVE è questa stessa cartella: non c'è niente da sincronizzare.")
 if not os.path.isdir(D):
     sys.exit(f"REPO_DRIVE non esiste: {D}. Chiedi all'utente se crearla o dove si trova.")
-ESCLUDI = [".git", ".DS_Store", "__pycache__", "materiali", "materiali-*", "cast", "cast-*",
+ESCLUDI = [".git", ".DS_Store", "Icon?", "__pycache__", "materiali", "materiali-*", "cast", "cast-*",
            "ads/*/video", "ads/*/lavoro", "ads/*/voce", "*.mp4", "*.mov", "*.wav", "*.mp3", "*.m4a", "*.webm"]
 cmd = ["rsync", "-a", "--update", "--no-links", "--itemize-changes"]
 for e in ESCLUDI:

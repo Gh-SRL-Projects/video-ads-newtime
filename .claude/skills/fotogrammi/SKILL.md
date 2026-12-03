@@ -43,6 +43,6 @@ description: Prepara un fotogramma per ogni scena di un'ad e lo fa approvare all
    - a orecchio, con Whisper (`kit/trascrivi.sh`): pronuncia delle parole italiane.
 4. Riferisci all'utente le clip buone e quelle con problemi (pronuncia, labiale), con la soluzione proposta: doppiaggio o allineamento del labiale. Non rigenerare senza ok.
 5. Annota in `prompt.md` e in `memoria.md` cosa hai generato e quanti crediti hai usato.
-6. Se sono stati creati personaggi nuovi o asset riusabili, chiedi se aggiornare anche la copia del progetto su Drive (`PREFERENZE.md`, sezione 6).
+6. Se sono stati creati personaggi nuovi o asset riusabili, aggiorna la copia del progetto su Drive senza chiedere (`PREFERENZE.md`, sezione 6: `python3 kit/sincronizza_repo.py --esegui`).
 
 Passo successivo: `/monta`.

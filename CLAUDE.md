@@ -37,9 +37,10 @@ Brand e prodotti attivi:
 | `.claude/skills/` | comandi `/nuova-ad`, `/copia-video`, `/fotogrammi`, `/monta`, `/nuovo-prodotto`; plugin `rea-video` (smontare un video di riferimento) e `remotion` |
 
 ## A inizio sessione
-1. Leggere `PREFERENZE.md` e il `.env` (`python3 kit/config.py`) e fare i controlli della sezione 2: cartella asset e collegamenti (`python3 kit/collega_asset.py --verifica`), connettori (Google Drive, Higgsfield, ElevenLabs), saldo. **Se manca qualcosa si chiede all'utente prima di lavorare.**
-2. Leggere `memoria.md` e `azienda/README.md`.
-3. Per un lavoro su un prodotto, leggere nell'ordine:
+1. L'hook di avvio ha già fatto `git pull`: se è fallito, risolvere prima di lavorare. Aggiornare la copia su Drive (`python3 kit/sincronizza_repo.py --esegui`).
+2. Leggere `PREFERENZE.md` e il `.env` (`python3 kit/config.py`) e fare i controlli della sezione 2: cartella asset e collegamenti (`python3 kit/collega_asset.py --verifica`), connettori (Google Drive, Higgsfield, ElevenLabs), saldo. **Se manca qualcosa si chiede all'utente prima di lavorare.**
+3. Leggere `memoria.md` e `azienda/README.md`.
+4. Per un lavoro su un prodotto, leggere nell'ordine:
    - `brand/<brand>/README.md`;
    - `prodotti/<prodotto>/README.md`, `dati-prodotto.md` e l'eventuale `conformita.md`;
    - il file del tipo di video in `istruzioni/tipi-video/`;
@@ -77,5 +78,5 @@ Ogni informazione si scrive **una volta sola**, al livello giusto: gli altri fil
   2. sovrascrivere solo dopo la conferma. Mai versioni contraddittorie.
 - **Asset:** tutto il materiale pesante sta nella cartella asset su Drive, divisa in `comuni/`, `brand/<brand>/` e `prodotti/<prodotto>/` (vedi `PREFERENZE.md`, sezione 3). Nel progetto ci sono solo collegamenti.
 - **Se manca un programma necessario, si chiede all'utente il permesso di installarlo e poi lo installa Claude** (`PREFERENZE.md`, sezione 2, punto 4).
-- **Dopo ogni generazione di video, quando l'utente aggiunge asset o quando cambiano le istruzioni, chiedere se aggiornare anche la copia del progetto su Drive** (`PREFERENZE.md`, sezione 6; script `kit/sincronizza_repo.py`).
+- **Pull da GitHub e copia del progetto su Drive sono automatici:** a inizio sessione (l'hook fa il pull), dopo ogni generazione di video, quando l'utente aggiunge asset o quando cambiano le istruzioni si aggiorna la copia su Drive senza chiedere (`PREFERENZE.md`, sezione 6; `python3 kit/sincronizza_repo.py --esegui`).
 - Aggiornare `memoria.md` con decisioni, stato dei lavori e crediti usati.
